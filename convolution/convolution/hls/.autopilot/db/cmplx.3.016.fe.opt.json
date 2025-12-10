@@ -1,0 +1,20 @@
+{
+  "0": {
+    "basicblocks": 8,
+    "calls": "",
+    "control_depth": 1,
+    "def_use_depth": 83,
+    "file": "convolution.cpp",
+    "fileloc": 3,
+    "instructions": 387,
+    "loads": {
+      "T": 55
+    },
+    "memory_accesses": 29,
+    "name": "convolution2d",
+    "stores": {
+      "T": 1
+    },
+    "total_instructions": 387
+  }
+}

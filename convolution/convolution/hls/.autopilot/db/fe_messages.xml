@@ -1,0 +1,42 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/convolution.hpp:67:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="convolution2d_optim" ARG_PragmaIsValid="1" ARG_PragmaType="loop_flatten" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/convolution.hpp:68:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="convolution2d_optim" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/convolution.hpp:69:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="convolution2d_optim" ARG_PragmaIsValid="1" ARG_PragmaOptions="factor=3" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="directive:1:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="convolution2d" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=convolution2d" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-359" msg_severity="INFO" msg_loc="src/convolution.hpp:49:0" msg_body="Unrolling loop 'loop_input_depth' (src/convolution.hpp:66:13) in function 'convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt;': changing partial unrolling into complete unrolling since the unrolling factor (=3) is no less than the loop trip count (=3).">
+        <args Factor="3" LoopLoc="src/convolution.hpp:66:13" LoopName="loop_input_depth" TripCount="3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="src/convolution.hpp:49:0" msg_body="Unrolling loop 'loop_input_depth' (src/convolution.hpp:66:13) in function 'convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt;' completely with a factor of 3">
+        <args Factor="3" LoopLoc="src/convolution.hpp:66:13" LoopName="loop_input_depth"/>
+    </msg>
+    <msg msg_groups="PRAGMA_PIPELINE" msg_id="214-189" msg_severity="WARNING" msg_loc="src/convolution.hpp:49:0" msg_body="Pipeline directive for loop 'loop_input_depth' (src/convolution.hpp:66:13) in function 'convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt;' has been removed because the loop is unrolled completely">
+        <args LoopLoc="src/convolution.hpp:66:13" LoopName="loop_input_depth"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="src/convolution.cpp:4:0" msg_body="Inlining function 'void convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt;(ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const (*) [32][3], ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; (*) [(32) - (2)][4], ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const (*) [3][3][3])' into 'convolution2d(ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const (*) [32][3], ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; (*) [30][4], ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const (*) [3][3][3])'">
+        <args Callee="void convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt;(ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const (*) [32][3], ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; (*) [(32) - (2)][4], ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const (*) [3][3][3])" Callee-DebugLoc="File src/convolution.hpp Line 49 Column 0" Caller="convolution2d(ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const (*) [32][3], ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; (*) [30][4], ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const (*) [3][3][3])" Caller-DebugLoc="File src/convolution.cpp Line 4 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="src/convolution.cpp:4:0" msg_body="Aggregating bram variable 'weights' with compact=bit mode in 32-bits">
+        <args AggregateTypeName="compact=bit" Bitwidth="32" HwTyName="bram" Name="weights"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="src/convolution.hpp:61:9" msg_body="Loop 'loop_kernel_line' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="loop_kernel_line"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="src/convolution.hpp:63:11" msg_body="Loop 'loop_kernel_column' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="loop_kernel_column"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="src/convolution.cpp:4:0" msg_body="Unrolling loop 'loop_kernel_line' (src/convolution.hpp:61:9) in function 'convolution2d' completely with a factor of 3">
+        <args Factor="3" LoopLoc="src/convolution.hpp:61:9" LoopName="loop_kernel_line"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="src/convolution.cpp:4:0" msg_body="Unrolling loop 'loop_kernel_column' (src/convolution.hpp:63:11) in function 'convolution2d' completely with a factor of 3">
+        <args Factor="3" LoopLoc="src/convolution.hpp:63:11" LoopName="loop_kernel_column"/>
+    </msg>
+</xilinx:hls_fe_msgs>
+

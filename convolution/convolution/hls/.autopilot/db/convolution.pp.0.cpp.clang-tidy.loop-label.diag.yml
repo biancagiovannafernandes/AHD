@@ -1,0 +1,40 @@
+---
+MainSourceFile:  'H:/AHD_convolution/convolution/convolution/hls/.autopilot/db/convolution.pp.0.cpp'
+Diagnostics:     
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_676_1:  '
+    FileOffset:      676
+    FilePath:        'C:\Xilinx\2025.1\Vitis\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'H:\AHD_convolution\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp'
+        Offset:          279886
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_676_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_690_1:  '
+    FileOffset:      690
+    FilePath:        'C:\Xilinx\2025.1\Vitis\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'H:\AHD_convolution\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp'
+        Offset:          280352
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_690_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_704_1:  '
+    FileOffset:      704
+    FilePath:        'C:\Xilinx\2025.1\Vitis\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'H:\AHD_convolution\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp'
+        Offset:          280819
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_704_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_1248_1:  '
+    FileOffset:      1248
+    FilePath:        'C:\Xilinx\2025.1\Vitis\common\technology\autopilot\etc\ap_fixed_base.h'
+    Replacements:    
+      - FilePath:        'H:\AHD_convolution\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp'
+        Offset:          574913
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_1248_1: '
+...

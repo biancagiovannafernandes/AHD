@@ -1,0 +1,457 @@
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:814:20: error: expected ';' after expression
+    bool signbit = _AP_ROOT_op_get_bit(op.V, _AP_W2 - 1);
+                   ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:562:17: note: expanded from macro '_ssdm_op_get_bit'
+    typeof(Val) __Val2__ = Val;                                      \
+                ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:814:20: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:562:17: note: expanded from macro '_ssdm_op_get_bit'
+    typeof(Val) __Val2__ = Val;                                      \
+                ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:1273:55: note: in instantiation of member function 'ap_fixed_base<64, 32, true, AP_TRN, AP_WRAP, 0>::ap_fixed_base' requested here
+    typename RType<_AP_W2, _AP_I2, _AP_S2>::mult_base r(0), t(0);
+                                                      ^
+H:\AHD_convolution\convolution\src/convolution.hpp:72:46: note: in instantiation of function template specialization 'ap_fixed_base<32, 16, true, AP_TRN, AP_WRAP, 0>::operator*<32, 16, true, AP_TRN, AP_WRAP, 0>' requested here
+              output_layer[i][j][k] += input * coef;
+                                             ^
+H:\AHD_convolution\convolution\src\convolution.cpp:5:3: note: in instantiation of function template specialization 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0>, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0> >' requested here
+  convolution2d_optim<32>(image, result, weights);
+  ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:814:20: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+    bool signbit = _AP_ROOT_op_get_bit(op.V, _AP_W2 - 1);
+                   ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:563:53: note: expanded from macro '_ssdm_op_get_bit'
+    bool __Result__ = __builtin_bit_select((void*)(&__Val2__), Bit); \
+                                                    ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:828:63: error: expected ';' after expression
+        bool qb = (F2 - _AP_F > _AP_W2) ? _AP_S2 && signbit : _AP_ROOT_op_get_bit(op.V, F2 - _AP_F - 1);
+                                                              ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:562:17: note: expanded from macro '_ssdm_op_get_bit'
+    typeof(Val) __Val2__ = Val;                                      \
+                ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:828:63: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:562:17: note: expanded from macro '_ssdm_op_get_bit'
+    typeof(Val) __Val2__ = Val;                                      \
+                ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:828:63: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:563:53: note: expanded from macro '_ssdm_op_get_bit'
+    bool __Result__ = __builtin_bit_select((void*)(&__Val2__), Bit); \
+                                                    ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:831:38: error: template argument for template type parameter must be a type
+        bool r = (F2 > _AP_F + 1) ? (_AP_ROOT_op_get_range(op.V, 0, hi) != 0) : false;
+                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:37: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                    ^~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:223:20: note: template parameter is declared here
+template <typename _Tp>
+                   ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:831:38: error: expected a qualified name after 'typename'
+        bool r = (F2 > _AP_F + 1) ? (_AP_ROOT_op_get_range(op.V, 0, hi) != 0) : false;
+                                     ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:51: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                                  ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:831:38: warning: use of undeclared identifier 'type'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:51: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                                  ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:831:38: error: expected ';' after expression
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:579:17: note: expanded from macro '_ssdm_op_get_range'
+    typeof(Val) __Val2__ = Val;                                             \
+                ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:831:38: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:579:17: note: expanded from macro '_ssdm_op_get_range'
+    typeof(Val) __Val2__ = Val;                                             \
+                ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:831:38: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:580:62: note: expanded from macro '_ssdm_op_get_range'
+    __builtin_bit_part_select((void*)(&__Result__), (void*)(&__Val2__), Lo, \
+                                                             ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:859:25: error: expected ';' after expression
+      bool newsignbit = _AP_ROOT_op_get_bit(Base::V, _AP_W - 1);
+                        ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:562:17: note: expanded from macro '_ssdm_op_get_bit'
+    typeof(Val) __Val2__ = Val;                                      \
+                ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:859:25: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:562:17: note: expanded from macro '_ssdm_op_get_bit'
+    typeof(Val) __Val2__ = Val;                                      \
+                ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:859:25: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:563:53: note: expanded from macro '_ssdm_op_get_bit'
+    bool __Result__ = __builtin_bit_select((void*)(&__Val2__), Bit); \
+                                                    ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:861:48: error: expected ';' after expression
+      bool lD = (pos1 < _AP_W2 && pos1 >= 0) ? _AP_ROOT_op_get_bit(op.V, pos1)
+                                               ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:562:17: note: expanded from macro '_ssdm_op_get_bit'
+    typeof(Val) __Val2__ = Val;                                      \
+                ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:861:48: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:562:17: note: expanded from macro '_ssdm_op_get_bit'
+    typeof(Val) __Val2__ = Val;                                      \
+                ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:861:48: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:563:53: note: expanded from macro '_ssdm_op_get_bit'
+    bool __Result__ = __builtin_bit_select((void*)(&__Val2__), Bit); \
+                                                    ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:871:22: error: template argument for template type parameter must be a type
+          Range2.V = _AP_ROOT_op_get_range(op.V, pos2, _AP_W2 - 1);
+                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:37: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                    ^~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:223:20: note: template parameter is declared here
+template <typename _Tp>
+                   ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:871:22: error: expected a qualified name after 'typename'
+          Range2.V = _AP_ROOT_op_get_range(op.V, pos2, _AP_W2 - 1);
+                     ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:51: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                                  ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:871:22: warning: use of undeclared identifier 'type'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:51: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                                  ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:871:22: error: expected ';' after expression
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:579:17: note: expanded from macro '_ssdm_op_get_range'
+    typeof(Val) __Val2__ = Val;                                             \
+                ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:871:22: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:579:17: note: expanded from macro '_ssdm_op_get_range'
+    typeof(Val) __Val2__ = Val;                                             \
+                ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:871:22: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:580:62: note: expanded from macro '_ssdm_op_get_range'
+    __builtin_bit_part_select((void*)(&__Result__), (void*)(&__Val2__), Lo, \
+                                                             ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:879:22: error: template argument for template type parameter must be a type
+          Range1.V = _AP_ROOT_op_get_range(op.V, pos1, _AP_W2 - 1);
+                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:37: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                    ^~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:223:20: note: template parameter is declared here
+template <typename _Tp>
+                   ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:879:22: error: expected a qualified name after 'typename'
+          Range1.V = _AP_ROOT_op_get_range(op.V, pos1, _AP_W2 - 1);
+                     ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:51: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                                  ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:879:22: warning: use of undeclared identifier 'type'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:51: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                                  ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:879:22: error: expected ';' after expression
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:579:17: note: expanded from macro '_ssdm_op_get_range'
+    typeof(Val) __Val2__ = Val;                                             \
+                ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:879:22: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:579:17: note: expanded from macro '_ssdm_op_get_range'
+    typeof(Val) __Val2__ = Val;                                             \
+                ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:879:22: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:580:62: note: expanded from macro '_ssdm_op_get_range'
+    __builtin_bit_part_select((void*)(&__Result__), (void*)(&__Val2__), Lo, \
+                                                             ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:903:26: error: template argument for template type parameter must be a type
+            (_AP_W > 1 ? _AP_ROOT_op_get_range(Base::V, 0, _AP_W - 2) == 0
+                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:37: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                    ^~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:223:20: note: template parameter is declared here
+template <typename _Tp>
+                   ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:903:26: error: expected a qualified name after 'typename'
+            (_AP_W > 1 ? _AP_ROOT_op_get_range(Base::V, 0, _AP_W - 2) == 0
+                         ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:51: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                                  ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:903:26: warning: use of undeclared identifier 'type'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:51: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                                  ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:903:26: error: expected ';' after expression
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:579:17: note: expanded from macro '_ssdm_op_get_range'
+    typeof(Val) __Val2__ = Val;                                             \
+                ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:903:26: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:579:17: note: expanded from macro '_ssdm_op_get_range'
+    typeof(Val) __Val2__ = Val;                                             \
+                ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:903:26: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:580:62: note: expanded from macro '_ssdm_op_get_range'
+    __builtin_bit_part_select((void*)(&__Result__), (void*)(&__Val2__), Lo, \
+                                                             ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:814:20: error: use of undeclared identifier 'typeof'
+    bool signbit = _AP_ROOT_op_get_bit(op.V, _AP_W2 - 1);
+                   ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:562:5: note: expanded from macro '_ssdm_op_get_bit'
+    typeof(Val) __Val2__ = Val;                                      \
+    ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:534:3: note: in instantiation of function template specialization 'ap_fixed_base<64, 32, true, AP_TRN, AP_WRAP, 0>::operator=<32, 32, true, AP_TRN, AP_WRAP, 0>' requested here
+  CTOR_FROM_INT(int, _AP_SIZE_int, true)
+  ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:516:11: note: expanded from macro 'CTOR_FROM_INT'
+    *this = tmp;                                                           \
+          ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:1273:55: note: in instantiation of member function 'ap_fixed_base<64, 32, true, AP_TRN, AP_WRAP, 0>::ap_fixed_base' requested here
+    typename RType<_AP_W2, _AP_I2, _AP_S2>::mult_base r(0), t(0);
+                                                      ^
+H:\AHD_convolution\convolution\src/convolution.hpp:72:46: note: in instantiation of function template specialization 'ap_fixed_base<32, 16, true, AP_TRN, AP_WRAP, 0>::operator*<32, 16, true, AP_TRN, AP_WRAP, 0>' requested here
+              output_layer[i][j][k] += input * coef;
+                                             ^
+H:\AHD_convolution\convolution\src\convolution.cpp:5:3: note: in instantiation of function template specialization 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0>, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0> >' requested here
+  convolution2d_optim<32>(image, result, weights);
+  ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:814:20: error: no member named '__Val2__' in 'ap_fixed_base<64, 32, true, AP_TRN, AP_WRAP, 0>'
+    bool signbit = _AP_ROOT_op_get_bit(op.V, _AP_W2 - 1);
+                   ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:562:17: note: expanded from macro '_ssdm_op_get_bit'
+    typeof(Val) __Val2__ = Val;                                      \
+                ^
+In file included from H:\AHD_convolution\convolution\src\convolution.cpp:1:
+In file included from H:\AHD_convolution\convolution\src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:814:20: error: no member named '__Val2__' in 'ap_fixed_base<64, 32, true, AP_TRN, AP_WRAP, 0>'
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:563:53: note: expanded from macro '_ssdm_op_get_bit'
+    bool __Result__ = __builtin_bit_select((void*)(&__Val2__), Bit); \
+                                                    ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]

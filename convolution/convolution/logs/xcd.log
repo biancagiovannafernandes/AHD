@@ -1,0 +1,500 @@
+12/10/25 09:23:12: Running xcd server. This server was built by gradle.
+12/10/25 09:23:12: Server was asked to start on port: '54440'
+12/10/25 09:23:12: Server is using token UUID: '309407c7-325d-486f-bca5-38c476179774'
+12/10/25 09:23:12: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 09:23:12: Attempting to start server on port '54440'
+12/10/25 09:23:12: Running Dispatch Server
+12/10/25 09:23:12: Version 2.2.0
+12/10/25 09:23:14: Dispatch Server: Accepted socket connection from client
+12/10/25 09:23:14: Starting Socket connection
+12/10/25 09:23:14: EXCHANGE_TOKEN received, server token: 309407c7-325d-486f-bca5-38c476179774, passed token: 309407c7-325d-486f-bca5-38c476179774
+12/10/25 09:23:26: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 09:23:26: SESSION_MGR: creating session with session uuid: 'd6b3cec5-e70b-4679-aabf-c5a9e6c3bc20' and name 'vitis-run_compile_convolution'
+12/10/25 09:23:26: KERNEL_SVC: creating session with uuid: 'd6b3cec5-e70b-4679-aabf-c5a9e6c3bc20' and name 'vitis-run_compile_convolution'
+12/10/25 09:23:26: GUIDANCE_SMGR: creating guidance session with uuid: 'd6b3cec5-e70b-4679-aabf-c5a9e6c3bc20' and name 'vitis-run_compile_convolution'
+12/10/25 09:23:26: SYSTEM_DIAGRAM: creating session with uuid: 'd6b3cec5-e70b-4679-aabf-c5a9e6c3bc20' and name 'vitis-run_compile_convolution'
+12/10/25 09:23:43: Dispatch Server: Accepted socket connection from client
+12/10/25 09:23:43: Starting Socket connection
+12/10/25 09:24:07: SESSION_MGR: closing session for UUID 'd6b3cec5-e70b-4679-aabf-c5a9e6c3bc20' with name 'vitis-run_compile_convolution'
+12/10/25 09:24:07: KERNEL_SVC: closing session for UUID 'd6b3cec5-e70b-4679-aabf-c5a9e6c3bc20' with name 'vitis-run_compile_convolution'
+12/10/25 09:24:07: GUIDANCE_SMGR: closing session for UUID 'd6b3cec5-e70b-4679-aabf-c5a9e6c3bc20' with name 'vitis-run_compile_convolution'
+12/10/25 09:24:07: SYSTEM_DIAGRAM: closing session for UUID 'd6b3cec5-e70b-4679-aabf-c5a9e6c3bc20' with name 'vitis-run_compile_convolution'
+12/10/25 09:24:07: STOP_SERVER received, server token: 309407c7-325d-486f-bca5-38c476179774, passed token: 309407c7-325d-486f-bca5-38c476179774
+12/10/25 09:24:07: Socket received request to stop server.
+12/10/25 09:24:07: Dispatch Server: do_await_stop
+12/10/25 09:24:07: SERVER: destructor for server bound to port 54440
+12/10/25 09:25:25: Running xcd server. This server was built by gradle.
+12/10/25 09:25:25: Server was asked to start on port: '54818'
+12/10/25 09:25:25: Server is using token UUID: '7d1dfb2b-a84f-45de-a784-e0719c0c41e0'
+12/10/25 09:25:25: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 09:25:25: Attempting to start server on port '54818'
+12/10/25 09:25:25: Running Dispatch Server
+12/10/25 09:25:25: Version 2.2.0
+12/10/25 09:25:27: Dispatch Server: Accepted socket connection from client
+12/10/25 09:25:27: Starting Socket connection
+12/10/25 09:25:27: EXCHANGE_TOKEN received, server token: 7d1dfb2b-a84f-45de-a784-e0719c0c41e0, passed token: 7d1dfb2b-a84f-45de-a784-e0719c0c41e0
+12/10/25 09:25:28: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 09:25:28: SESSION_MGR: creating session with session uuid: 'a5d1d3a0-a26a-4383-8f07-82525302ca5c' and name 'v++_compile_convolution'
+12/10/25 09:25:28: KERNEL_SVC: creating session with uuid: 'a5d1d3a0-a26a-4383-8f07-82525302ca5c' and name 'v++_compile_convolution'
+12/10/25 09:25:28: GUIDANCE_SMGR: creating guidance session with uuid: 'a5d1d3a0-a26a-4383-8f07-82525302ca5c' and name 'v++_compile_convolution'
+12/10/25 09:25:28: SYSTEM_DIAGRAM: creating session with uuid: 'a5d1d3a0-a26a-4383-8f07-82525302ca5c' and name 'v++_compile_convolution'
+12/10/25 09:25:35: Dispatch Server: Accepted socket connection from client
+12/10/25 09:25:35: Starting Socket connection
+12/10/25 09:26:26: SESSION_MGR: closing session for UUID 'a5d1d3a0-a26a-4383-8f07-82525302ca5c' with name 'v++_compile_convolution'
+12/10/25 09:26:26: KERNEL_SVC: closing session for UUID 'a5d1d3a0-a26a-4383-8f07-82525302ca5c' with name 'v++_compile_convolution'
+12/10/25 09:26:26: GUIDANCE_SMGR: closing session for UUID 'a5d1d3a0-a26a-4383-8f07-82525302ca5c' with name 'v++_compile_convolution'
+12/10/25 09:26:26: SYSTEM_DIAGRAM: closing session for UUID 'a5d1d3a0-a26a-4383-8f07-82525302ca5c' with name 'v++_compile_convolution'
+12/10/25 09:26:26: STOP_SERVER received, server token: 7d1dfb2b-a84f-45de-a784-e0719c0c41e0, passed token: 7d1dfb2b-a84f-45de-a784-e0719c0c41e0
+12/10/25 09:26:26: Socket received request to stop server.
+12/10/25 09:26:26: Dispatch Server: do_await_stop
+12/10/25 09:26:26: SERVER: destructor for server bound to port 54818
+12/10/25 09:30:03: Running xcd server. This server was built by gradle.
+12/10/25 09:30:03: Server was asked to start on port: '55743'
+12/10/25 09:30:03: Server is using token UUID: 'dfd0d4d7-27df-4f4a-add8-3dbac59be59d'
+12/10/25 09:30:03: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 09:30:03: Attempting to start server on port '55743'
+12/10/25 09:30:03: Running Dispatch Server
+12/10/25 09:30:03: Version 2.2.0
+12/10/25 09:30:05: Dispatch Server: Accepted socket connection from client
+12/10/25 09:30:05: Starting Socket connection
+12/10/25 09:30:05: EXCHANGE_TOKEN received, server token: dfd0d4d7-27df-4f4a-add8-3dbac59be59d, passed token: dfd0d4d7-27df-4f4a-add8-3dbac59be59d
+12/10/25 09:30:06: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 09:30:06: SESSION_MGR: creating session with session uuid: '3b1b49d9-3cc7-4328-9151-c368eaf9a6f1' and name 'vitis-run_compile_convolution'
+12/10/25 09:30:06: KERNEL_SVC: creating session with uuid: '3b1b49d9-3cc7-4328-9151-c368eaf9a6f1' and name 'vitis-run_compile_convolution'
+12/10/25 09:30:06: GUIDANCE_SMGR: creating guidance session with uuid: '3b1b49d9-3cc7-4328-9151-c368eaf9a6f1' and name 'vitis-run_compile_convolution'
+12/10/25 09:30:06: SYSTEM_DIAGRAM: creating session with uuid: '3b1b49d9-3cc7-4328-9151-c368eaf9a6f1' and name 'vitis-run_compile_convolution'
+12/10/25 09:30:14: Dispatch Server: Accepted socket connection from client
+12/10/25 09:30:14: Starting Socket connection
+12/10/25 09:30:20: SESSION_MGR: closing session for UUID '3b1b49d9-3cc7-4328-9151-c368eaf9a6f1' with name 'vitis-run_compile_convolution'
+12/10/25 09:30:20: KERNEL_SVC: closing session for UUID '3b1b49d9-3cc7-4328-9151-c368eaf9a6f1' with name 'vitis-run_compile_convolution'
+12/10/25 09:30:20: GUIDANCE_SMGR: closing session for UUID '3b1b49d9-3cc7-4328-9151-c368eaf9a6f1' with name 'vitis-run_compile_convolution'
+12/10/25 09:30:20: SYSTEM_DIAGRAM: closing session for UUID '3b1b49d9-3cc7-4328-9151-c368eaf9a6f1' with name 'vitis-run_compile_convolution'
+12/10/25 09:30:20: STOP_SERVER received, server token: dfd0d4d7-27df-4f4a-add8-3dbac59be59d, passed token: dfd0d4d7-27df-4f4a-add8-3dbac59be59d
+12/10/25 09:30:20: Socket received request to stop server.
+12/10/25 09:30:20: Dispatch Server: do_await_stop
+12/10/25 09:30:20: SERVER: destructor for server bound to port 55743
+12/10/25 09:32:20: Running xcd server. This server was built by gradle.
+12/10/25 09:32:20: Server was asked to start on port: '55777'
+12/10/25 09:32:20: Server is using token UUID: '17b8cb3f-14a7-4ea8-b13b-30326274d42a'
+12/10/25 09:32:20: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 09:32:20: Attempting to start server on port '55777'
+12/10/25 09:32:20: Running Dispatch Server
+12/10/25 09:32:20: Version 2.2.0
+12/10/25 09:32:22: Dispatch Server: Accepted socket connection from client
+12/10/25 09:32:22: Starting Socket connection
+12/10/25 09:32:22: EXCHANGE_TOKEN received, server token: 17b8cb3f-14a7-4ea8-b13b-30326274d42a, passed token: 17b8cb3f-14a7-4ea8-b13b-30326274d42a
+12/10/25 09:32:22: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 09:32:22: SESSION_MGR: creating session with session uuid: '94521896-9546-4726-a719-652d4d3e660f' and name 'v++_compile_convolution'
+12/10/25 09:32:22: KERNEL_SVC: creating session with uuid: '94521896-9546-4726-a719-652d4d3e660f' and name 'v++_compile_convolution'
+12/10/25 09:32:22: GUIDANCE_SMGR: creating guidance session with uuid: '94521896-9546-4726-a719-652d4d3e660f' and name 'v++_compile_convolution'
+12/10/25 09:32:22: SYSTEM_DIAGRAM: creating session with uuid: '94521896-9546-4726-a719-652d4d3e660f' and name 'v++_compile_convolution'
+12/10/25 09:32:30: Dispatch Server: Accepted socket connection from client
+12/10/25 09:32:30: Starting Socket connection
+12/10/25 09:33:03: SESSION_MGR: closing session for UUID '94521896-9546-4726-a719-652d4d3e660f' with name 'v++_compile_convolution'
+12/10/25 09:33:03: KERNEL_SVC: closing session for UUID '94521896-9546-4726-a719-652d4d3e660f' with name 'v++_compile_convolution'
+12/10/25 09:33:03: GUIDANCE_SMGR: closing session for UUID '94521896-9546-4726-a719-652d4d3e660f' with name 'v++_compile_convolution'
+12/10/25 09:33:04: SYSTEM_DIAGRAM: closing session for UUID '94521896-9546-4726-a719-652d4d3e660f' with name 'v++_compile_convolution'
+12/10/25 09:33:04: STOP_SERVER received, server token: 17b8cb3f-14a7-4ea8-b13b-30326274d42a, passed token: 17b8cb3f-14a7-4ea8-b13b-30326274d42a
+12/10/25 09:33:04: Socket received request to stop server.
+12/10/25 09:33:04: Dispatch Server: do_await_stop
+12/10/25 09:33:04: SERVER: destructor for server bound to port 55777
+12/10/25 09:56:58: Running xcd server. This server was built by gradle.
+12/10/25 09:56:58: Server was asked to start on port: '62082'
+12/10/25 09:56:58: Server is using token UUID: '6166aaa7-21cd-4b72-84dc-759ea93215ea'
+12/10/25 09:56:58: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 09:56:58: Attempting to start server on port '62082'
+12/10/25 09:56:58: Running Dispatch Server
+12/10/25 09:56:58: Version 2.2.0
+12/10/25 09:57:01: Dispatch Server: Accepted socket connection from client
+12/10/25 09:57:01: Starting Socket connection
+12/10/25 09:57:01: EXCHANGE_TOKEN received, server token: 6166aaa7-21cd-4b72-84dc-759ea93215ea, passed token: 6166aaa7-21cd-4b72-84dc-759ea93215ea
+12/10/25 09:57:01: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 09:57:01: SESSION_MGR: creating session with session uuid: '5663f31c-3335-455f-b369-a0dbe9e4c4f6' and name 'vitis-run_compile_convolution'
+12/10/25 09:57:01: KERNEL_SVC: creating session with uuid: '5663f31c-3335-455f-b369-a0dbe9e4c4f6' and name 'vitis-run_compile_convolution'
+12/10/25 09:57:01: GUIDANCE_SMGR: creating guidance session with uuid: '5663f31c-3335-455f-b369-a0dbe9e4c4f6' and name 'vitis-run_compile_convolution'
+12/10/25 09:57:01: SYSTEM_DIAGRAM: creating session with uuid: '5663f31c-3335-455f-b369-a0dbe9e4c4f6' and name 'vitis-run_compile_convolution'
+12/10/25 09:57:12: Dispatch Server: Accepted socket connection from client
+12/10/25 09:57:12: Starting Socket connection
+12/10/25 09:57:24: SESSION_MGR: closing session for UUID '5663f31c-3335-455f-b369-a0dbe9e4c4f6' with name 'vitis-run_compile_convolution'
+12/10/25 09:57:24: KERNEL_SVC: closing session for UUID '5663f31c-3335-455f-b369-a0dbe9e4c4f6' with name 'vitis-run_compile_convolution'
+12/10/25 09:57:24: GUIDANCE_SMGR: closing session for UUID '5663f31c-3335-455f-b369-a0dbe9e4c4f6' with name 'vitis-run_compile_convolution'
+12/10/25 09:57:24: SYSTEM_DIAGRAM: closing session for UUID '5663f31c-3335-455f-b369-a0dbe9e4c4f6' with name 'vitis-run_compile_convolution'
+12/10/25 09:57:24: STOP_SERVER received, server token: 6166aaa7-21cd-4b72-84dc-759ea93215ea, passed token: 6166aaa7-21cd-4b72-84dc-759ea93215ea
+12/10/25 09:57:24: Socket received request to stop server.
+12/10/25 09:57:24: Dispatch Server: do_await_stop
+12/10/25 09:57:24: SERVER: destructor for server bound to port 62082
+12/10/25 09:57:39: Running xcd server. This server was built by gradle.
+12/10/25 09:57:39: Server was asked to start on port: '62156'
+12/10/25 09:57:39: Server is using token UUID: '251bbfce-a05e-486f-a2aa-e470df3465fe'
+12/10/25 09:57:39: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 09:57:39: Attempting to start server on port '62156'
+12/10/25 09:57:39: Running Dispatch Server
+12/10/25 09:57:39: Version 2.2.0
+12/10/25 09:57:42: Dispatch Server: Accepted socket connection from client
+12/10/25 09:57:42: Starting Socket connection
+12/10/25 09:57:42: EXCHANGE_TOKEN received, server token: 251bbfce-a05e-486f-a2aa-e470df3465fe, passed token: 251bbfce-a05e-486f-a2aa-e470df3465fe
+12/10/25 09:57:42: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 09:57:42: SESSION_MGR: creating session with session uuid: 'de10d5b6-3868-4ed8-aad0-fec0e2f23d64' and name 'v++_compile_convolution'
+12/10/25 09:57:42: KERNEL_SVC: creating session with uuid: 'de10d5b6-3868-4ed8-aad0-fec0e2f23d64' and name 'v++_compile_convolution'
+12/10/25 09:57:42: GUIDANCE_SMGR: creating guidance session with uuid: 'de10d5b6-3868-4ed8-aad0-fec0e2f23d64' and name 'v++_compile_convolution'
+12/10/25 09:57:42: SYSTEM_DIAGRAM: creating session with uuid: 'de10d5b6-3868-4ed8-aad0-fec0e2f23d64' and name 'v++_compile_convolution'
+12/10/25 09:57:50: Dispatch Server: Accepted socket connection from client
+12/10/25 09:57:50: Starting Socket connection
+12/10/25 09:58:32: SESSION_MGR: closing session for UUID 'de10d5b6-3868-4ed8-aad0-fec0e2f23d64' with name 'v++_compile_convolution'
+12/10/25 09:58:32: KERNEL_SVC: closing session for UUID 'de10d5b6-3868-4ed8-aad0-fec0e2f23d64' with name 'v++_compile_convolution'
+12/10/25 09:58:32: GUIDANCE_SMGR: closing session for UUID 'de10d5b6-3868-4ed8-aad0-fec0e2f23d64' with name 'v++_compile_convolution'
+12/10/25 09:58:32: SYSTEM_DIAGRAM: closing session for UUID 'de10d5b6-3868-4ed8-aad0-fec0e2f23d64' with name 'v++_compile_convolution'
+12/10/25 09:58:32: STOP_SERVER received, server token: 251bbfce-a05e-486f-a2aa-e470df3465fe, passed token: 251bbfce-a05e-486f-a2aa-e470df3465fe
+12/10/25 09:58:32: Socket received request to stop server.
+12/10/25 09:58:32: Dispatch Server: do_await_stop
+12/10/25 09:58:32: SERVER: destructor for server bound to port 62156
+12/10/25 09:59:13: Running xcd server. This server was built by gradle.
+12/10/25 09:59:13: Server was asked to start on port: '65093'
+12/10/25 09:59:13: Server is using token UUID: '57872d74-35f4-4869-a99e-d80ff407f230'
+12/10/25 09:59:13: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 09:59:13: Attempting to start server on port '65093'
+12/10/25 09:59:13: Running Dispatch Server
+12/10/25 09:59:13: Version 2.2.0
+12/10/25 09:59:15: Dispatch Server: Accepted socket connection from client
+12/10/25 09:59:15: Starting Socket connection
+12/10/25 09:59:15: EXCHANGE_TOKEN received, server token: 57872d74-35f4-4869-a99e-d80ff407f230, passed token: 57872d74-35f4-4869-a99e-d80ff407f230
+12/10/25 09:59:16: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 09:59:16: SESSION_MGR: creating session with session uuid: '6f357056-e4ae-43fa-b192-fe7fbcdb801b' and name 'vitis-run_compile_convolution'
+12/10/25 09:59:16: KERNEL_SVC: creating session with uuid: '6f357056-e4ae-43fa-b192-fe7fbcdb801b' and name 'vitis-run_compile_convolution'
+12/10/25 09:59:16: GUIDANCE_SMGR: creating guidance session with uuid: '6f357056-e4ae-43fa-b192-fe7fbcdb801b' and name 'vitis-run_compile_convolution'
+12/10/25 09:59:16: SYSTEM_DIAGRAM: creating session with uuid: '6f357056-e4ae-43fa-b192-fe7fbcdb801b' and name 'vitis-run_compile_convolution'
+12/10/25 09:59:23: Dispatch Server: Accepted socket connection from client
+12/10/25 09:59:23: Starting Socket connection
+12/10/25 09:59:31: SESSION_MGR: closing session for UUID '6f357056-e4ae-43fa-b192-fe7fbcdb801b' with name 'vitis-run_compile_convolution'
+12/10/25 09:59:31: KERNEL_SVC: closing session for UUID '6f357056-e4ae-43fa-b192-fe7fbcdb801b' with name 'vitis-run_compile_convolution'
+12/10/25 09:59:31: GUIDANCE_SMGR: closing session for UUID '6f357056-e4ae-43fa-b192-fe7fbcdb801b' with name 'vitis-run_compile_convolution'
+12/10/25 09:59:31: SYSTEM_DIAGRAM: closing session for UUID '6f357056-e4ae-43fa-b192-fe7fbcdb801b' with name 'vitis-run_compile_convolution'
+12/10/25 09:59:31: STOP_SERVER received, server token: 57872d74-35f4-4869-a99e-d80ff407f230, passed token: 57872d74-35f4-4869-a99e-d80ff407f230
+12/10/25 09:59:31: Socket received request to stop server.
+12/10/25 09:59:31: Dispatch Server: do_await_stop
+12/10/25 09:59:31: SERVER: destructor for server bound to port 65093
+12/10/25 10:00:09: Running xcd server. This server was built by gradle.
+12/10/25 10:00:09: Server was asked to start on port: '65172'
+12/10/25 10:00:09: Server is using token UUID: '1a5c6dde-6476-44d8-b23d-dbca2e2f61c7'
+12/10/25 10:00:09: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 10:00:09: Attempting to start server on port '65172'
+12/10/25 10:00:09: Running Dispatch Server
+12/10/25 10:00:09: Version 2.2.0
+12/10/25 10:00:12: Dispatch Server: Accepted socket connection from client
+12/10/25 10:00:12: Starting Socket connection
+12/10/25 10:00:12: EXCHANGE_TOKEN received, server token: 1a5c6dde-6476-44d8-b23d-dbca2e2f61c7, passed token: 1a5c6dde-6476-44d8-b23d-dbca2e2f61c7
+12/10/25 10:00:12: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 10:00:12: SESSION_MGR: creating session with session uuid: '0dfd2e3a-d2f7-4c64-9a16-4f591cd43667' and name 'v++_compile_convolution'
+12/10/25 10:00:12: KERNEL_SVC: creating session with uuid: '0dfd2e3a-d2f7-4c64-9a16-4f591cd43667' and name 'v++_compile_convolution'
+12/10/25 10:00:12: GUIDANCE_SMGR: creating guidance session with uuid: '0dfd2e3a-d2f7-4c64-9a16-4f591cd43667' and name 'v++_compile_convolution'
+12/10/25 10:00:12: SYSTEM_DIAGRAM: creating session with uuid: '0dfd2e3a-d2f7-4c64-9a16-4f591cd43667' and name 'v++_compile_convolution'
+12/10/25 10:00:20: Dispatch Server: Accepted socket connection from client
+12/10/25 10:00:20: Starting Socket connection
+12/10/25 10:01:02: SESSION_MGR: closing session for UUID '0dfd2e3a-d2f7-4c64-9a16-4f591cd43667' with name 'v++_compile_convolution'
+12/10/25 10:01:02: KERNEL_SVC: closing session for UUID '0dfd2e3a-d2f7-4c64-9a16-4f591cd43667' with name 'v++_compile_convolution'
+12/10/25 10:01:02: GUIDANCE_SMGR: closing session for UUID '0dfd2e3a-d2f7-4c64-9a16-4f591cd43667' with name 'v++_compile_convolution'
+12/10/25 10:01:03: SYSTEM_DIAGRAM: closing session for UUID '0dfd2e3a-d2f7-4c64-9a16-4f591cd43667' with name 'v++_compile_convolution'
+12/10/25 10:01:03: STOP_SERVER received, server token: 1a5c6dde-6476-44d8-b23d-dbca2e2f61c7, passed token: 1a5c6dde-6476-44d8-b23d-dbca2e2f61c7
+12/10/25 10:01:03: Socket received request to stop server.
+12/10/25 10:01:03: Dispatch Server: do_await_stop
+12/10/25 10:01:03: SERVER: destructor for server bound to port 65172
+12/10/25 10:03:58: Running xcd server. This server was built by gradle.
+12/10/25 10:03:58: Server was asked to start on port: '62621'
+12/10/25 10:03:58: Server is using token UUID: '6d0a4bb6-3c08-4c92-a06c-09c5f5854c2b'
+12/10/25 10:03:58: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 10:03:58: Attempting to start server on port '62621'
+12/10/25 10:03:58: Running Dispatch Server
+12/10/25 10:03:58: Version 2.2.0
+12/10/25 10:04:00: Dispatch Server: Accepted socket connection from client
+12/10/25 10:04:00: Starting Socket connection
+12/10/25 10:04:00: EXCHANGE_TOKEN received, server token: 6d0a4bb6-3c08-4c92-a06c-09c5f5854c2b, passed token: 6d0a4bb6-3c08-4c92-a06c-09c5f5854c2b
+12/10/25 10:04:01: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 10:04:01: SESSION_MGR: creating session with session uuid: '0c792800-590d-430c-b6ee-8d3164caa96c' and name 'vitis-run_compile_convolution'
+12/10/25 10:04:01: KERNEL_SVC: creating session with uuid: '0c792800-590d-430c-b6ee-8d3164caa96c' and name 'vitis-run_compile_convolution'
+12/10/25 10:04:01: GUIDANCE_SMGR: creating guidance session with uuid: '0c792800-590d-430c-b6ee-8d3164caa96c' and name 'vitis-run_compile_convolution'
+12/10/25 10:04:01: SYSTEM_DIAGRAM: creating session with uuid: '0c792800-590d-430c-b6ee-8d3164caa96c' and name 'vitis-run_compile_convolution'
+12/10/25 10:04:08: Dispatch Server: Accepted socket connection from client
+12/10/25 10:04:08: Starting Socket connection
+12/10/25 10:04:16: SESSION_MGR: closing session for UUID '0c792800-590d-430c-b6ee-8d3164caa96c' with name 'vitis-run_compile_convolution'
+12/10/25 10:04:16: KERNEL_SVC: closing session for UUID '0c792800-590d-430c-b6ee-8d3164caa96c' with name 'vitis-run_compile_convolution'
+12/10/25 10:04:16: GUIDANCE_SMGR: closing session for UUID '0c792800-590d-430c-b6ee-8d3164caa96c' with name 'vitis-run_compile_convolution'
+12/10/25 10:04:16: SYSTEM_DIAGRAM: closing session for UUID '0c792800-590d-430c-b6ee-8d3164caa96c' with name 'vitis-run_compile_convolution'
+12/10/25 10:04:16: STOP_SERVER received, server token: 6d0a4bb6-3c08-4c92-a06c-09c5f5854c2b, passed token: 6d0a4bb6-3c08-4c92-a06c-09c5f5854c2b
+12/10/25 10:04:16: Socket received request to stop server.
+12/10/25 10:04:16: Dispatch Server: do_await_stop
+12/10/25 10:04:16: SERVER: destructor for server bound to port 62621
+12/10/25 10:04:22: Running xcd server. This server was built by gradle.
+12/10/25 10:04:22: Server was asked to start on port: '62689'
+12/10/25 10:04:22: Server is using token UUID: '6a8c91f9-b66a-4545-b6f9-6ba2028cc290'
+12/10/25 10:04:22: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 10:04:22: Attempting to start server on port '62689'
+12/10/25 10:04:22: Running Dispatch Server
+12/10/25 10:04:22: Version 2.2.0
+12/10/25 10:04:24: Dispatch Server: Accepted socket connection from client
+12/10/25 10:04:24: Starting Socket connection
+12/10/25 10:04:24: EXCHANGE_TOKEN received, server token: 6a8c91f9-b66a-4545-b6f9-6ba2028cc290, passed token: 6a8c91f9-b66a-4545-b6f9-6ba2028cc290
+12/10/25 10:04:25: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 10:04:25: SESSION_MGR: creating session with session uuid: '6ba189d7-bf64-47e8-9b23-2d9921b671a7' and name 'v++_compile_convolution'
+12/10/25 10:04:25: KERNEL_SVC: creating session with uuid: '6ba189d7-bf64-47e8-9b23-2d9921b671a7' and name 'v++_compile_convolution'
+12/10/25 10:04:25: GUIDANCE_SMGR: creating guidance session with uuid: '6ba189d7-bf64-47e8-9b23-2d9921b671a7' and name 'v++_compile_convolution'
+12/10/25 10:04:25: SYSTEM_DIAGRAM: creating session with uuid: '6ba189d7-bf64-47e8-9b23-2d9921b671a7' and name 'v++_compile_convolution'
+12/10/25 10:04:33: Dispatch Server: Accepted socket connection from client
+12/10/25 10:04:33: Starting Socket connection
+12/10/25 10:05:14: SESSION_MGR: closing session for UUID '6ba189d7-bf64-47e8-9b23-2d9921b671a7' with name 'v++_compile_convolution'
+12/10/25 10:05:14: KERNEL_SVC: closing session for UUID '6ba189d7-bf64-47e8-9b23-2d9921b671a7' with name 'v++_compile_convolution'
+12/10/25 10:05:14: GUIDANCE_SMGR: closing session for UUID '6ba189d7-bf64-47e8-9b23-2d9921b671a7' with name 'v++_compile_convolution'
+12/10/25 10:05:14: SYSTEM_DIAGRAM: closing session for UUID '6ba189d7-bf64-47e8-9b23-2d9921b671a7' with name 'v++_compile_convolution'
+12/10/25 10:05:14: STOP_SERVER received, server token: 6a8c91f9-b66a-4545-b6f9-6ba2028cc290, passed token: 6a8c91f9-b66a-4545-b6f9-6ba2028cc290
+12/10/25 10:05:14: Socket received request to stop server.
+12/10/25 10:05:14: Dispatch Server: do_await_stop
+12/10/25 10:05:14: SERVER: destructor for server bound to port 62689
+12/10/25 10:06:05: Running xcd server. This server was built by gradle.
+12/10/25 10:06:05: Server was asked to start on port: '62716'
+12/10/25 10:06:05: Server is using token UUID: '19e1194c-5398-412f-b85c-3f7a8b098dfe'
+12/10/25 10:06:05: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 10:06:05: Attempting to start server on port '62716'
+12/10/25 10:06:05: Running Dispatch Server
+12/10/25 10:06:05: Version 2.2.0
+12/10/25 10:06:07: Dispatch Server: Accepted socket connection from client
+12/10/25 10:06:07: Starting Socket connection
+12/10/25 10:06:07: EXCHANGE_TOKEN received, server token: 19e1194c-5398-412f-b85c-3f7a8b098dfe, passed token: 19e1194c-5398-412f-b85c-3f7a8b098dfe
+12/10/25 10:06:08: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 10:06:08: SESSION_MGR: creating session with session uuid: '62d89a2f-69a0-4116-aaf0-3cf1189dec58' and name 'vitis-run_compile_convolution'
+12/10/25 10:06:08: KERNEL_SVC: creating session with uuid: '62d89a2f-69a0-4116-aaf0-3cf1189dec58' and name 'vitis-run_compile_convolution'
+12/10/25 10:06:08: GUIDANCE_SMGR: creating guidance session with uuid: '62d89a2f-69a0-4116-aaf0-3cf1189dec58' and name 'vitis-run_compile_convolution'
+12/10/25 10:06:08: SYSTEM_DIAGRAM: creating session with uuid: '62d89a2f-69a0-4116-aaf0-3cf1189dec58' and name 'vitis-run_compile_convolution'
+12/10/25 10:06:15: Dispatch Server: Accepted socket connection from client
+12/10/25 10:06:15: Starting Socket connection
+12/10/25 10:06:23: SESSION_MGR: closing session for UUID '62d89a2f-69a0-4116-aaf0-3cf1189dec58' with name 'vitis-run_compile_convolution'
+12/10/25 10:06:23: KERNEL_SVC: closing session for UUID '62d89a2f-69a0-4116-aaf0-3cf1189dec58' with name 'vitis-run_compile_convolution'
+12/10/25 10:06:23: GUIDANCE_SMGR: closing session for UUID '62d89a2f-69a0-4116-aaf0-3cf1189dec58' with name 'vitis-run_compile_convolution'
+12/10/25 10:06:23: SYSTEM_DIAGRAM: closing session for UUID '62d89a2f-69a0-4116-aaf0-3cf1189dec58' with name 'vitis-run_compile_convolution'
+12/10/25 10:06:23: STOP_SERVER received, server token: 19e1194c-5398-412f-b85c-3f7a8b098dfe, passed token: 19e1194c-5398-412f-b85c-3f7a8b098dfe
+12/10/25 10:06:23: Socket received request to stop server.
+12/10/25 10:06:23: Dispatch Server: do_await_stop
+12/10/25 10:06:23: SERVER: destructor for server bound to port 62716
+12/10/25 10:06:33: Running xcd server. This server was built by gradle.
+12/10/25 10:06:33: Server was asked to start on port: '62789'
+12/10/25 10:06:33: Server is using token UUID: 'f02ae06e-8f7d-4044-b521-2c6b02b7a797'
+12/10/25 10:06:33: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 10:06:33: Attempting to start server on port '62789'
+12/10/25 10:06:33: Running Dispatch Server
+12/10/25 10:06:33: Version 2.2.0
+12/10/25 10:06:36: Dispatch Server: Accepted socket connection from client
+12/10/25 10:06:36: Starting Socket connection
+12/10/25 10:06:36: EXCHANGE_TOKEN received, server token: f02ae06e-8f7d-4044-b521-2c6b02b7a797, passed token: f02ae06e-8f7d-4044-b521-2c6b02b7a797
+12/10/25 10:06:36: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 10:06:36: SESSION_MGR: creating session with session uuid: 'c66abe96-4bc0-43ff-be87-ae951bfe7950' and name 'v++_compile_convolution'
+12/10/25 10:06:36: KERNEL_SVC: creating session with uuid: 'c66abe96-4bc0-43ff-be87-ae951bfe7950' and name 'v++_compile_convolution'
+12/10/25 10:06:36: GUIDANCE_SMGR: creating guidance session with uuid: 'c66abe96-4bc0-43ff-be87-ae951bfe7950' and name 'v++_compile_convolution'
+12/10/25 10:06:36: SYSTEM_DIAGRAM: creating session with uuid: 'c66abe96-4bc0-43ff-be87-ae951bfe7950' and name 'v++_compile_convolution'
+12/10/25 10:06:44: Dispatch Server: Accepted socket connection from client
+12/10/25 10:06:44: Starting Socket connection
+12/10/25 10:07:27: SESSION_MGR: closing session for UUID 'c66abe96-4bc0-43ff-be87-ae951bfe7950' with name 'v++_compile_convolution'
+12/10/25 10:07:27: KERNEL_SVC: closing session for UUID 'c66abe96-4bc0-43ff-be87-ae951bfe7950' with name 'v++_compile_convolution'
+12/10/25 10:07:27: GUIDANCE_SMGR: closing session for UUID 'c66abe96-4bc0-43ff-be87-ae951bfe7950' with name 'v++_compile_convolution'
+12/10/25 10:07:27: SYSTEM_DIAGRAM: closing session for UUID 'c66abe96-4bc0-43ff-be87-ae951bfe7950' with name 'v++_compile_convolution'
+12/10/25 10:07:27: STOP_SERVER received, server token: f02ae06e-8f7d-4044-b521-2c6b02b7a797, passed token: f02ae06e-8f7d-4044-b521-2c6b02b7a797
+12/10/25 10:07:27: Socket received request to stop server.
+12/10/25 10:07:27: Dispatch Server: do_await_stop
+12/10/25 10:07:27: SERVER: destructor for server bound to port 62789
+12/10/25 10:08:05: Running xcd server. This server was built by gradle.
+12/10/25 10:08:05: Server was asked to start on port: '62806'
+12/10/25 10:08:05: Server is using token UUID: 'c77b1636-dac7-4ba0-842d-aba21df1435a'
+12/10/25 10:08:05: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 10:08:05: Attempting to start server on port '62806'
+12/10/25 10:08:05: Running Dispatch Server
+12/10/25 10:08:05: Version 2.2.0
+12/10/25 10:08:08: Dispatch Server: Accepted socket connection from client
+12/10/25 10:08:08: Starting Socket connection
+12/10/25 10:08:08: EXCHANGE_TOKEN received, server token: c77b1636-dac7-4ba0-842d-aba21df1435a, passed token: c77b1636-dac7-4ba0-842d-aba21df1435a
+12/10/25 10:08:08: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 10:08:08: SESSION_MGR: creating session with session uuid: '6b31c2a1-ee77-4038-af33-e3b7a99676e7' and name 'vitis-run_compile_convolution'
+12/10/25 10:08:08: KERNEL_SVC: creating session with uuid: '6b31c2a1-ee77-4038-af33-e3b7a99676e7' and name 'vitis-run_compile_convolution'
+12/10/25 10:08:08: GUIDANCE_SMGR: creating guidance session with uuid: '6b31c2a1-ee77-4038-af33-e3b7a99676e7' and name 'vitis-run_compile_convolution'
+12/10/25 10:08:08: SYSTEM_DIAGRAM: creating session with uuid: '6b31c2a1-ee77-4038-af33-e3b7a99676e7' and name 'vitis-run_compile_convolution'
+12/10/25 10:08:16: Dispatch Server: Accepted socket connection from client
+12/10/25 10:08:16: Starting Socket connection
+12/10/25 10:08:24: SESSION_MGR: closing session for UUID '6b31c2a1-ee77-4038-af33-e3b7a99676e7' with name 'vitis-run_compile_convolution'
+12/10/25 10:08:24: KERNEL_SVC: closing session for UUID '6b31c2a1-ee77-4038-af33-e3b7a99676e7' with name 'vitis-run_compile_convolution'
+12/10/25 10:08:24: GUIDANCE_SMGR: closing session for UUID '6b31c2a1-ee77-4038-af33-e3b7a99676e7' with name 'vitis-run_compile_convolution'
+12/10/25 10:08:24: SYSTEM_DIAGRAM: closing session for UUID '6b31c2a1-ee77-4038-af33-e3b7a99676e7' with name 'vitis-run_compile_convolution'
+12/10/25 10:08:24: STOP_SERVER received, server token: c77b1636-dac7-4ba0-842d-aba21df1435a, passed token: c77b1636-dac7-4ba0-842d-aba21df1435a
+12/10/25 10:08:24: Socket received request to stop server.
+12/10/25 10:08:24: Dispatch Server: do_await_stop
+12/10/25 10:08:24: SERVER: destructor for server bound to port 62806
+12/10/25 10:09:34: Running xcd server. This server was built by gradle.
+12/10/25 10:09:34: Server was asked to start on port: '62893'
+12/10/25 10:09:34: Server is using token UUID: '233b70fb-ea5d-44d6-84dc-7867c22ee455'
+12/10/25 10:09:34: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 10:09:34: Attempting to start server on port '62893'
+12/10/25 10:09:34: Running Dispatch Server
+12/10/25 10:09:34: Version 2.2.0
+12/10/25 10:09:37: Dispatch Server: Accepted socket connection from client
+12/10/25 10:09:37: Starting Socket connection
+12/10/25 10:09:37: EXCHANGE_TOKEN received, server token: 233b70fb-ea5d-44d6-84dc-7867c22ee455, passed token: 233b70fb-ea5d-44d6-84dc-7867c22ee455
+12/10/25 10:09:37: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 10:09:37: SESSION_MGR: creating session with session uuid: '9dbb2d92-6700-4f21-9ee2-5895a33ec505' and name 'v++_compile_convolution'
+12/10/25 10:09:37: KERNEL_SVC: creating session with uuid: '9dbb2d92-6700-4f21-9ee2-5895a33ec505' and name 'v++_compile_convolution'
+12/10/25 10:09:37: GUIDANCE_SMGR: creating guidance session with uuid: '9dbb2d92-6700-4f21-9ee2-5895a33ec505' and name 'v++_compile_convolution'
+12/10/25 10:09:37: SYSTEM_DIAGRAM: creating session with uuid: '9dbb2d92-6700-4f21-9ee2-5895a33ec505' and name 'v++_compile_convolution'
+12/10/25 10:09:45: Dispatch Server: Accepted socket connection from client
+12/10/25 10:09:45: Starting Socket connection
+12/10/25 10:10:26: SESSION_MGR: closing session for UUID '9dbb2d92-6700-4f21-9ee2-5895a33ec505' with name 'v++_compile_convolution'
+12/10/25 10:10:26: KERNEL_SVC: closing session for UUID '9dbb2d92-6700-4f21-9ee2-5895a33ec505' with name 'v++_compile_convolution'
+12/10/25 10:10:26: GUIDANCE_SMGR: closing session for UUID '9dbb2d92-6700-4f21-9ee2-5895a33ec505' with name 'v++_compile_convolution'
+12/10/25 10:10:26: SYSTEM_DIAGRAM: closing session for UUID '9dbb2d92-6700-4f21-9ee2-5895a33ec505' with name 'v++_compile_convolution'
+12/10/25 10:10:26: STOP_SERVER received, server token: 233b70fb-ea5d-44d6-84dc-7867c22ee455, passed token: 233b70fb-ea5d-44d6-84dc-7867c22ee455
+12/10/25 10:10:26: Socket received request to stop server.
+12/10/25 10:10:26: Dispatch Server: do_await_stop
+12/10/25 10:10:26: SERVER: destructor for server bound to port 62893
+12/10/25 10:13:46: Running xcd server. This server was built by gradle.
+12/10/25 10:13:46: Server was asked to start on port: '55786'
+12/10/25 10:13:46: Server is using token UUID: '2f1ee8a3-07d7-46c4-bb83-3f5d3513d737'
+12/10/25 10:13:46: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 10:13:47: Attempting to start server on port '55786'
+12/10/25 10:13:47: Running Dispatch Server
+12/10/25 10:13:47: Version 2.2.0
+12/10/25 10:13:49: Dispatch Server: Accepted socket connection from client
+12/10/25 10:13:49: Starting Socket connection
+12/10/25 10:13:49: EXCHANGE_TOKEN received, server token: 2f1ee8a3-07d7-46c4-bb83-3f5d3513d737, passed token: 2f1ee8a3-07d7-46c4-bb83-3f5d3513d737
+12/10/25 10:13:49: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 10:13:49: SESSION_MGR: creating session with session uuid: '171dfc27-5523-4ab8-bcd8-5ce0cd071486' and name 'vitis-run_compile_convolution'
+12/10/25 10:13:49: KERNEL_SVC: creating session with uuid: '171dfc27-5523-4ab8-bcd8-5ce0cd071486' and name 'vitis-run_compile_convolution'
+12/10/25 10:13:49: GUIDANCE_SMGR: creating guidance session with uuid: '171dfc27-5523-4ab8-bcd8-5ce0cd071486' and name 'vitis-run_compile_convolution'
+12/10/25 10:13:49: SYSTEM_DIAGRAM: creating session with uuid: '171dfc27-5523-4ab8-bcd8-5ce0cd071486' and name 'vitis-run_compile_convolution'
+12/10/25 10:13:58: Dispatch Server: Accepted socket connection from client
+12/10/25 10:13:58: Starting Socket connection
+12/10/25 10:14:06: SESSION_MGR: closing session for UUID '171dfc27-5523-4ab8-bcd8-5ce0cd071486' with name 'vitis-run_compile_convolution'
+12/10/25 10:14:06: KERNEL_SVC: closing session for UUID '171dfc27-5523-4ab8-bcd8-5ce0cd071486' with name 'vitis-run_compile_convolution'
+12/10/25 10:14:06: GUIDANCE_SMGR: closing session for UUID '171dfc27-5523-4ab8-bcd8-5ce0cd071486' with name 'vitis-run_compile_convolution'
+12/10/25 10:14:06: SYSTEM_DIAGRAM: closing session for UUID '171dfc27-5523-4ab8-bcd8-5ce0cd071486' with name 'vitis-run_compile_convolution'
+12/10/25 10:14:06: STOP_SERVER received, server token: 2f1ee8a3-07d7-46c4-bb83-3f5d3513d737, passed token: 2f1ee8a3-07d7-46c4-bb83-3f5d3513d737
+12/10/25 10:14:06: Socket received request to stop server.
+12/10/25 10:14:06: Dispatch Server: do_await_stop
+12/10/25 10:14:06: SERVER: destructor for server bound to port 55786
+12/10/25 10:14:40: Running xcd server. This server was built by gradle.
+12/10/25 10:14:40: Server was asked to start on port: '54843'
+12/10/25 10:14:40: Server is using token UUID: '159efa10-9f53-4009-9bf4-c26925e5bad2'
+12/10/25 10:14:40: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 10:14:40: Attempting to start server on port '54843'
+12/10/25 10:14:40: Running Dispatch Server
+12/10/25 10:14:40: Version 2.2.0
+12/10/25 10:14:42: Dispatch Server: Accepted socket connection from client
+12/10/25 10:14:42: Starting Socket connection
+12/10/25 10:14:42: EXCHANGE_TOKEN received, server token: 159efa10-9f53-4009-9bf4-c26925e5bad2, passed token: 159efa10-9f53-4009-9bf4-c26925e5bad2
+12/10/25 10:14:42: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 10:14:42: SESSION_MGR: creating session with session uuid: '1e20721f-cd44-40d5-b2b8-baf01e7a0191' and name 'v++_compile_convolution'
+12/10/25 10:14:42: KERNEL_SVC: creating session with uuid: '1e20721f-cd44-40d5-b2b8-baf01e7a0191' and name 'v++_compile_convolution'
+12/10/25 10:14:42: GUIDANCE_SMGR: creating guidance session with uuid: '1e20721f-cd44-40d5-b2b8-baf01e7a0191' and name 'v++_compile_convolution'
+12/10/25 10:14:42: SYSTEM_DIAGRAM: creating session with uuid: '1e20721f-cd44-40d5-b2b8-baf01e7a0191' and name 'v++_compile_convolution'
+12/10/25 10:14:51: Dispatch Server: Accepted socket connection from client
+12/10/25 10:14:51: Starting Socket connection
+12/10/25 10:15:33: SESSION_MGR: closing session for UUID '1e20721f-cd44-40d5-b2b8-baf01e7a0191' with name 'v++_compile_convolution'
+12/10/25 10:15:33: KERNEL_SVC: closing session for UUID '1e20721f-cd44-40d5-b2b8-baf01e7a0191' with name 'v++_compile_convolution'
+12/10/25 10:15:33: GUIDANCE_SMGR: closing session for UUID '1e20721f-cd44-40d5-b2b8-baf01e7a0191' with name 'v++_compile_convolution'
+12/10/25 10:15:33: SYSTEM_DIAGRAM: closing session for UUID '1e20721f-cd44-40d5-b2b8-baf01e7a0191' with name 'v++_compile_convolution'
+12/10/25 10:15:33: STOP_SERVER received, server token: 159efa10-9f53-4009-9bf4-c26925e5bad2, passed token: 159efa10-9f53-4009-9bf4-c26925e5bad2
+12/10/25 10:15:33: Socket received request to stop server.
+12/10/25 10:15:33: Dispatch Server: do_await_stop
+12/10/25 10:15:33: SERVER: destructor for server bound to port 54843
+12/10/25 10:17:18: Running xcd server. This server was built by gradle.
+12/10/25 10:17:18: Server was asked to start on port: '51578'
+12/10/25 10:17:18: Server is using token UUID: 'd808a979-6ad3-4f9c-ba02-d451b335a9d3'
+12/10/25 10:17:18: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 10:17:18: Attempting to start server on port '51578'
+12/10/25 10:17:18: Running Dispatch Server
+12/10/25 10:17:18: Version 2.2.0
+12/10/25 10:17:20: Dispatch Server: Accepted socket connection from client
+12/10/25 10:17:20: Starting Socket connection
+12/10/25 10:17:20: EXCHANGE_TOKEN received, server token: d808a979-6ad3-4f9c-ba02-d451b335a9d3, passed token: d808a979-6ad3-4f9c-ba02-d451b335a9d3
+12/10/25 10:17:21: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 10:17:21: SESSION_MGR: creating session with session uuid: '85924e70-7020-48e6-b144-186b604726e4' and name 'vitis-run_compile_convolution'
+12/10/25 10:17:21: KERNEL_SVC: creating session with uuid: '85924e70-7020-48e6-b144-186b604726e4' and name 'vitis-run_compile_convolution'
+12/10/25 10:17:21: GUIDANCE_SMGR: creating guidance session with uuid: '85924e70-7020-48e6-b144-186b604726e4' and name 'vitis-run_compile_convolution'
+12/10/25 10:17:21: SYSTEM_DIAGRAM: creating session with uuid: '85924e70-7020-48e6-b144-186b604726e4' and name 'vitis-run_compile_convolution'
+12/10/25 10:17:28: Dispatch Server: Accepted socket connection from client
+12/10/25 10:17:28: Starting Socket connection
+12/10/25 10:17:35: SESSION_MGR: closing session for UUID '85924e70-7020-48e6-b144-186b604726e4' with name 'vitis-run_compile_convolution'
+12/10/25 10:17:35: KERNEL_SVC: closing session for UUID '85924e70-7020-48e6-b144-186b604726e4' with name 'vitis-run_compile_convolution'
+12/10/25 10:17:35: GUIDANCE_SMGR: closing session for UUID '85924e70-7020-48e6-b144-186b604726e4' with name 'vitis-run_compile_convolution'
+12/10/25 10:17:35: SYSTEM_DIAGRAM: closing session for UUID '85924e70-7020-48e6-b144-186b604726e4' with name 'vitis-run_compile_convolution'
+12/10/25 10:17:35: STOP_SERVER received, server token: d808a979-6ad3-4f9c-ba02-d451b335a9d3, passed token: d808a979-6ad3-4f9c-ba02-d451b335a9d3
+12/10/25 10:17:35: Socket received request to stop server.
+12/10/25 10:17:35: Dispatch Server: do_await_stop
+12/10/25 10:17:35: SERVER: destructor for server bound to port 51578
+12/10/25 10:18:00: Running xcd server. This server was built by gradle.
+12/10/25 10:18:00: Server was asked to start on port: '51648'
+12/10/25 10:18:00: Server is using token UUID: 'f90cae92-0344-41b6-99e1-4f2f015f29d3'
+12/10/25 10:18:00: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 10:18:00: Attempting to start server on port '51648'
+12/10/25 10:18:00: Running Dispatch Server
+12/10/25 10:18:00: Version 2.2.0
+12/10/25 10:18:02: Dispatch Server: Accepted socket connection from client
+12/10/25 10:18:02: Starting Socket connection
+12/10/25 10:18:02: EXCHANGE_TOKEN received, server token: f90cae92-0344-41b6-99e1-4f2f015f29d3, passed token: f90cae92-0344-41b6-99e1-4f2f015f29d3
+12/10/25 10:18:03: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 10:18:03: SESSION_MGR: creating session with session uuid: '5f75295c-85f2-46cc-ace8-d92c9f032969' and name 'v++_compile_convolution'
+12/10/25 10:18:03: KERNEL_SVC: creating session with uuid: '5f75295c-85f2-46cc-ace8-d92c9f032969' and name 'v++_compile_convolution'
+12/10/25 10:18:03: GUIDANCE_SMGR: creating guidance session with uuid: '5f75295c-85f2-46cc-ace8-d92c9f032969' and name 'v++_compile_convolution'
+12/10/25 10:18:03: SYSTEM_DIAGRAM: creating session with uuid: '5f75295c-85f2-46cc-ace8-d92c9f032969' and name 'v++_compile_convolution'
+12/10/25 10:18:11: Dispatch Server: Accepted socket connection from client
+12/10/25 10:18:11: Starting Socket connection
+12/10/25 10:18:30: SESSION_MGR: closing session for UUID '5f75295c-85f2-46cc-ace8-d92c9f032969' with name 'v++_compile_convolution'
+12/10/25 10:18:30: KERNEL_SVC: closing session for UUID '5f75295c-85f2-46cc-ace8-d92c9f032969' with name 'v++_compile_convolution'
+12/10/25 10:18:30: GUIDANCE_SMGR: closing session for UUID '5f75295c-85f2-46cc-ace8-d92c9f032969' with name 'v++_compile_convolution'
+12/10/25 10:18:30: SYSTEM_DIAGRAM: closing session for UUID '5f75295c-85f2-46cc-ace8-d92c9f032969' with name 'v++_compile_convolution'
+12/10/25 10:18:30: STOP_SERVER received, server token: f90cae92-0344-41b6-99e1-4f2f015f29d3, passed token: f90cae92-0344-41b6-99e1-4f2f015f29d3
+12/10/25 10:18:30: Socket received request to stop server.
+12/10/25 10:18:30: Dispatch Server: do_await_stop
+12/10/25 10:18:30: SERVER: destructor for server bound to port 51648
+12/10/25 10:19:12: Running xcd server. This server was built by gradle.
+12/10/25 10:19:12: Server was asked to start on port: '59479'
+12/10/25 10:19:12: Server is using token UUID: '5ad9a82d-0539-4c82-a738-c644dc95e1b1'
+12/10/25 10:19:12: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 10:19:12: Attempting to start server on port '59479'
+12/10/25 10:19:12: Running Dispatch Server
+12/10/25 10:19:12: Version 2.2.0
+12/10/25 10:19:14: Dispatch Server: Accepted socket connection from client
+12/10/25 10:19:14: Starting Socket connection
+12/10/25 10:19:14: EXCHANGE_TOKEN received, server token: 5ad9a82d-0539-4c82-a738-c644dc95e1b1, passed token: 5ad9a82d-0539-4c82-a738-c644dc95e1b1
+12/10/25 10:19:15: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 10:19:15: SESSION_MGR: creating session with session uuid: '6fb01d8b-3756-4897-bea0-59cb7952a287' and name 'vitis-run_compile_convolution'
+12/10/25 10:19:15: KERNEL_SVC: creating session with uuid: '6fb01d8b-3756-4897-bea0-59cb7952a287' and name 'vitis-run_compile_convolution'
+12/10/25 10:19:15: GUIDANCE_SMGR: creating guidance session with uuid: '6fb01d8b-3756-4897-bea0-59cb7952a287' and name 'vitis-run_compile_convolution'
+12/10/25 10:19:15: SYSTEM_DIAGRAM: creating session with uuid: '6fb01d8b-3756-4897-bea0-59cb7952a287' and name 'vitis-run_compile_convolution'
+12/10/25 10:19:22: Dispatch Server: Accepted socket connection from client
+12/10/25 10:19:22: Starting Socket connection
+12/10/25 10:19:29: SESSION_MGR: closing session for UUID '6fb01d8b-3756-4897-bea0-59cb7952a287' with name 'vitis-run_compile_convolution'
+12/10/25 10:19:29: KERNEL_SVC: closing session for UUID '6fb01d8b-3756-4897-bea0-59cb7952a287' with name 'vitis-run_compile_convolution'
+12/10/25 10:19:29: GUIDANCE_SMGR: closing session for UUID '6fb01d8b-3756-4897-bea0-59cb7952a287' with name 'vitis-run_compile_convolution'
+12/10/25 10:19:29: SYSTEM_DIAGRAM: closing session for UUID '6fb01d8b-3756-4897-bea0-59cb7952a287' with name 'vitis-run_compile_convolution'
+12/10/25 10:19:29: STOP_SERVER received, server token: 5ad9a82d-0539-4c82-a738-c644dc95e1b1, passed token: 5ad9a82d-0539-4c82-a738-c644dc95e1b1
+12/10/25 10:19:29: Socket received request to stop server.
+12/10/25 10:19:29: Dispatch Server: do_await_stop
+12/10/25 10:19:29: SERVER: destructor for server bound to port 59479
+12/10/25 10:19:41: Running xcd server. This server was built by gradle.
+12/10/25 10:19:41: Server was asked to start on port: '59539'
+12/10/25 10:19:41: Server is using token UUID: '560ae104-ea48-463a-9d94-68955371f27e'
+12/10/25 10:19:41: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+12/10/25 10:19:41: Attempting to start server on port '59539'
+12/10/25 10:19:41: Running Dispatch Server
+12/10/25 10:19:41: Version 2.2.0
+12/10/25 10:19:43: Dispatch Server: Accepted socket connection from client
+12/10/25 10:19:43: Starting Socket connection
+12/10/25 10:19:43: EXCHANGE_TOKEN received, server token: 560ae104-ea48-463a-9d94-68955371f27e, passed token: 560ae104-ea48-463a-9d94-68955371f27e
+12/10/25 10:19:44: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+12/10/25 10:19:44: SESSION_MGR: creating session with session uuid: '4dfd7095-53e4-4590-a340-7a184afe81c4' and name 'v++_compile_convolution'
+12/10/25 10:19:44: KERNEL_SVC: creating session with uuid: '4dfd7095-53e4-4590-a340-7a184afe81c4' and name 'v++_compile_convolution'
+12/10/25 10:19:44: GUIDANCE_SMGR: creating guidance session with uuid: '4dfd7095-53e4-4590-a340-7a184afe81c4' and name 'v++_compile_convolution'
+12/10/25 10:19:44: SYSTEM_DIAGRAM: creating session with uuid: '4dfd7095-53e4-4590-a340-7a184afe81c4' and name 'v++_compile_convolution'
+12/10/25 10:19:51: Dispatch Server: Accepted socket connection from client
+12/10/25 10:19:51: Starting Socket connection
+12/10/25 10:20:40: SESSION_MGR: closing session for UUID '4dfd7095-53e4-4590-a340-7a184afe81c4' with name 'v++_compile_convolution'
+12/10/25 10:20:40: KERNEL_SVC: closing session for UUID '4dfd7095-53e4-4590-a340-7a184afe81c4' with name 'v++_compile_convolution'
+12/10/25 10:20:40: GUIDANCE_SMGR: closing session for UUID '4dfd7095-53e4-4590-a340-7a184afe81c4' with name 'v++_compile_convolution'
+12/10/25 10:20:40: SYSTEM_DIAGRAM: closing session for UUID '4dfd7095-53e4-4590-a340-7a184afe81c4' with name 'v++_compile_convolution'
+12/10/25 10:20:40: STOP_SERVER received, server token: 560ae104-ea48-463a-9d94-68955371f27e, passed token: 560ae104-ea48-463a-9d94-68955371f27e
+12/10/25 10:20:40: Socket received request to stop server.
+12/10/25 10:20:40: Dispatch Server: do_await_stop
+12/10/25 10:20:40: SERVER: destructor for server bound to port 59539

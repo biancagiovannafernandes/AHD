@@ -1,0 +1,111 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir H:/AHD_convolution/convolution/convolution 
+INFO: [HLS 200-2176] Writing Vitis IDE component file H:/AHD_convolution/convolution/convolution/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'H:/AHD_convolution/convolution/convolution'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file H:/AHD_convolution/convolution/hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/convolution.cpp' from H:/AHD_convolution/convolution/hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file 'H:/AHD_convolution/convolution/src/convolution.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/convolution.hpp' from H:/AHD_convolution/convolution/hls_config.cfg(11)
+INFO: [HLS 200-10] Adding design file 'H:/AHD_convolution/convolution/src/convolution.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=./src/testbench.cpp' from H:/AHD_convolution/convolution/hls_config.cfg(12)
+INFO: [HLS 200-10] Adding test bench file 'H:/AHD_convolution/convolution/src/testbench.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=convolution2d' from H:/AHD_convolution/convolution/hls_config.cfg(13)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from H:/AHD_convolution/convolution/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xa7z020clg484-1I' from H:/AHD_convolution/convolution/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xa7z020-clg484-1I'
+INFO: [HLS 200-1465] Applying config ini 'clock=10ns' from H:/AHD_convolution/convolution/hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying config ini 'clock_uncertainty=13%' from H:/AHD_convolution/convolution/hls_config.cfg(8)
+INFO: [SYN 201-201] Setting up clock 'default' with an uncertainty of 1.3ns.
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from H:/AHD_convolution/convolution/hls_config.cfg(5)
+INFO: [HLS 200-1465] Applying config ini 'syn.compile.enable_auto_rewind=0' from H:/AHD_convolution/convolution/hls_config.cfg(9)
+INFO: [HLS 200-2176] Writing Vitis IDE component file H:/AHD_convolution/convolution/convolution/vitis-comp.json
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 2 seconds. CPU system time: 3 seconds. Elapsed time: 6.322 seconds; current allocated memory: 136.152 MB.
+INFO: [HLS 200-10] Analyzing design file 'src/convolution.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 13.378 seconds; current allocated memory: 138.609 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 200-1995] There were 85 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (H:/AHD_convolution/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 62 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details (H:/AHD_convolution/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 55 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (H:/AHD_convolution/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 45 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (H:/AHD_convolution/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 45 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (H:/AHD_convolution/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 45 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details (H:/AHD_convolution/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 45 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (H:/AHD_convolution/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 45 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (H:/AHD_convolution/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 45 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (H:/AHD_convolution/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 48 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (H:/AHD_convolution/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 48 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details (H:/AHD_convolution/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 183 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (H:/AHD_convolution/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 183 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (H:/AHD_convolution/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 183 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (H:/AHD_convolution/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 245 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details (H:/AHD_convolution/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 254 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (H:/AHD_convolution/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-178] Inlining function 'void convolution2d_ref<32, 32, 3, 4, float, float>(float const (*) [32][3], float (*) [(32) - (2)][4], float const (*) [3][3][3])' into 'convolution2d(float const (*) [32][3], float (*) [30][4], float const (*) [3][3][3])' (src/convolution.cpp:4:0)
+INFO: [HLS 214-376] automatically set the pipeline for Loop< loop_output_depth> at src/convolution.hpp:25:7 
+INFO: [HLS 214-291] Loop 'loop_kernel_line' is marked as complete unroll implied by the pipeline pragma (src/convolution.hpp:28:9)
+INFO: [HLS 214-291] Loop 'loop_kernel_column' is marked as complete unroll implied by the pipeline pragma (src/convolution.hpp:30:11)
+INFO: [HLS 214-291] Loop 'loop_input_depth' is marked as complete unroll implied by the pipeline pragma (src/convolution.hpp:33:13)
+INFO: [HLS 214-186] Unrolling loop 'loop_kernel_line' (src/convolution.hpp:28:9) in function 'convolution2d' completely with a factor of 3 (src/convolution.cpp:4:0)
+INFO: [HLS 214-186] Unrolling loop 'loop_kernel_column' (src/convolution.hpp:30:11) in function 'convolution2d' completely with a factor of 3 (src/convolution.cpp:4:0)
+INFO: [HLS 214-186] Unrolling loop 'loop_input_depth' (src/convolution.hpp:33:13) in function 'convolution2d' completely with a factor of 3 (src/convolution.cpp:4:0)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 22.331 seconds; current allocated memory: 140.551 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.035 seconds; current allocated memory: 140.551 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.112 seconds; current allocated memory: 144.770 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.043 seconds; current allocated memory: 146.883 MB.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.138 seconds; current allocated memory: 168.465 MB.
+WARNING: [HLS 200-960] Cannot flatten loop 'loop_output_column' (src/convolution.hpp:22:5) in function 'convolution2d' either the parent loop or sub loop is do-while loop.
+Resolution: For help on HLS 200-960 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-960.html
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.112 seconds; current allocated memory: 168.473 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'convolution2d' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'convolution2d' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'loop_output_depth'.
+WARNING: [HLS 200-885] The II Violation in module 'convolution2d' (loop 'loop_output_depth'): Unable to schedule 'load' operation 32 bit ('weights_load_1', src/convolution.hpp:35->src/convolution.cpp:5) on array 'weights' due to limited memory ports (II = 1). Please consider using a memory core with more ports or partitioning the array 'weights'.
+Resolution: For help on HLS 200-885 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-885.html
+WARNING: [HLS 200-885] The II Violation in module 'convolution2d' (loop 'loop_output_depth'): Unable to schedule 'load' operation 32 bit ('weights_load_3', src/convolution.hpp:35->src/convolution.cpp:5) on array 'weights' due to limited memory ports (II = 2). Please consider using a memory core with more ports or partitioning the array 'weights'.
+Resolution: For help on HLS 200-885 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-885.html
+WARNING: [HLS 200-885] The II Violation in module 'convolution2d' (loop 'loop_output_depth'): Unable to schedule 'load' operation 32 bit ('weights_load_5', src/convolution.hpp:35->src/convolution.cpp:5) on array 'weights' due to limited memory ports (II = 3). Please consider using a memory core with more ports or partitioning the array 'weights'.
+Resolution: For help on HLS 200-885 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-885.html
+WARNING: [HLS 200-885] The II Violation in module 'convolution2d' (loop 'loop_output_depth'): Unable to schedule 'load' operation 32 bit ('weights_load_7', src/convolution.hpp:35->src/convolution.cpp:5) on array 'weights' due to limited memory ports (II = 4). Please consider using a memory core with more ports or partitioning the array 'weights'.
+Resolution: For help on HLS 200-885 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-885.html
+WARNING: [HLS 200-885] The II Violation in module 'convolution2d' (loop 'loop_output_depth'): Unable to schedule 'load' operation 32 bit ('weights_load_21', src/convolution.hpp:35->src/convolution.cpp:5) on array 'weights' due to limited memory ports (II = 11). Please consider using a memory core with more ports or partitioning the array 'weights'.
+Resolution: For help on HLS 200-885 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-885.html
+WARNING: [HLS 200-885] The II Violation in module 'convolution2d' (loop 'loop_output_depth'): Unable to schedule 'load' operation 32 bit ('weights_load_25', src/convolution.hpp:35->src/convolution.cpp:5) on array 'weights' due to limited memory ports (II = 13). Please consider using a memory core with more ports or partitioning the array 'weights'.
+Resolution: For help on HLS 200-885 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-885.html
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 14, Depth = 142, loop 'loop_output_depth'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.71 seconds; current allocated memory: 169.461 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.126 seconds; current allocated memory: 171.078 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'convolution2d' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-500] Setting interface mode on port 'convolution2d/image_r' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'convolution2d/result' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'convolution2d/weights' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'convolution2d' to 'ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Generating core module 'fadd_32ns_32ns_32_5_full_dsp_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_4_max_dsp_1': 2 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'convolution2d'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 2.101 seconds; current allocated memory: 176.309 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 4.844 seconds; current allocated memory: 187.371 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 1 seconds. CPU system time: 2 seconds. Elapsed time: 2.64 seconds; current allocated memory: 190.559 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for convolution2d.
+INFO: [VLOG 209-307] Generating Verilog RTL for convolution2d.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were NOT satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 117.71 MHz
+INFO: [HLS 200-112] Total CPU user time: 4 seconds. Total CPU system time: 9 seconds. Total elapsed time: 54.961 seconds; peak allocated memory: 190.609 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 1m 0s

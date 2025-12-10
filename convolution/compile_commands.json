@@ -1,0 +1,27 @@
+[
+  {
+    "directory": "H:\\AHD_convolution\\convolution",
+    "arguments": [
+      "C:\\Xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\2025.1\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=convolution2d",
+      "-c",
+      "H:\\AHD_convolution\\convolution\\.\\src\\convolution.cpp"
+    ],
+    "file": "H:\\AHD_convolution\\convolution\\.\\src\\convolution.cpp"
+  },
+  {
+    "directory": "H:\\AHD_convolution\\convolution",
+    "arguments": [
+      "C:\\Xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\Xilinx\\2025.1\\Vitis\\include",
+      "-c",
+      "H:\\AHD_convolution\\convolution\\.\\src\\testbench.cpp"
+    ],
+    "file": "H:\\AHD_convolution\\convolution\\.\\src\\testbench.cpp"
+  }
+]

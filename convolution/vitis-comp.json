@@ -1,0 +1,13 @@
+{
+  "name": "convolution",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "convolution"
+  },
+  "useSysrootToolchain": false,
+  "template": "empty_hls_component"
+}

@@ -1,0 +1,32 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "1",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "convolution.cpp",
+    "fileloc": 3,
+    "instructions": 2,
+    "memory_accesses": 0,
+    "name": "convolution2d",
+    "total_instructions": 478
+  },
+  "1": {
+    "basicblocks": 37,
+    "calls": "",
+    "control_depth": 1,
+    "def_use_depth": 2,
+    "file": "convolution.hpp",
+    "fileloc": 47,
+    "instructions": 102,
+    "loads": {
+      "L": 2
+    },
+    "memory_accesses": 6,
+    "name": "convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0>, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0> >",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 476
+  }
+}
