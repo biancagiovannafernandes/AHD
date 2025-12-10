@@ -1,0 +1,312 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir C:/Users/bdecastr/AHD/convolution/convolution 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/bdecastr/AHD/convolution/convolution/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Users/bdecastr/AHD/convolution/convolution'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file C:/Users/bdecastr/AHD/convolution/hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/convolution.cpp' from C:/Users/bdecastr/AHD/convolution/hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file 'C:/Users/bdecastr/AHD/convolution/src/convolution.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/convolution.hpp' from C:/Users/bdecastr/AHD/convolution/hls_config.cfg(11)
+INFO: [HLS 200-10] Adding design file 'C:/Users/bdecastr/AHD/convolution/src/convolution.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=./src/testbench.cpp' from C:/Users/bdecastr/AHD/convolution/hls_config.cfg(12)
+INFO: [HLS 200-10] Adding test bench file 'C:/Users/bdecastr/AHD/convolution/src/testbench.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=convolution2d' from C:/Users/bdecastr/AHD/convolution/hls_config.cfg(13)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from C:/Users/bdecastr/AHD/convolution/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xa7z020clg484-1I' from C:/Users/bdecastr/AHD/convolution/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xa7z020-clg484-1I'
+INFO: [HLS 200-1465] Applying config ini 'clock=10ns' from C:/Users/bdecastr/AHD/convolution/hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying config ini 'clock_uncertainty=13%' from C:/Users/bdecastr/AHD/convolution/hls_config.cfg(8)
+INFO: [SYN 201-201] Setting up clock 'default' with an uncertainty of 1.3ns.
+INFO: [HLS 200-1465] Applying config ini 'csim.setup=0' from C:/Users/bdecastr/AHD/convolution/hls_config.cfg(14)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from C:/Users/bdecastr/AHD/convolution/hls_config.cfg(5)
+INFO: [HLS 200-1465] Applying config ini 'syn.compile.enable_auto_rewind=0' from C:/Users/bdecastr/AHD/convolution/hls_config.cfg(9)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Users/bdecastr/AHD/convolution/convolution/vitis-comp.json
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+   Compiling ../../../../src/testbench.cpp in debug mode
+   Compiling ../../../../src/convolution.cpp in debug mode
+   Generating csim.exe
+In file included from ../../../../src/testbench.cpp:5:
+In file included from ../../../../src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/include/ap_fixed.h:9:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/ap_common.h:677:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/2025.1/Vitis/include/hls_half.h:26:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/2025.1/Vitis/include/hls_fpo.h:140:
+In file included from C:/Xilinx/2025.1/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/2025.1/Vitis/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/2025.1/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+In file included from ../../../../src/convolution.cpp:1:
+In file included from ../../../../src/convolution.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/include/ap_fixed.h:9:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/ap_common.h:677:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/2025.1/Vitis/include/hls_half.h:26:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/2025.1/Vitis/include/hls_fpo.h:140:
+In file included from C:/Xilinx/2025.1/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/2025.1/Vitis/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/2025.1/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+1 warning generated.
+Error at: [1][11][1], expected: 9.594773, got: -12229.131836
+Error at: [1][16][1], expected: 5.315619, got: -13750.143555
+Error at: [1][16][2], expected: 5.419764, got: -13744.746094
+Error at: [1][17][1], expected: 2.147542, got: -13981.432617
+Error at: [1][17][2], expected: 2.052353, got: -13979.400391
+Error at: [1][21][1], expected: 4.221956, got: -14929.168945
+Error at: [2][11][1], expected: 38.278481, got: -20750.945312
+Error at: [2][12][1], expected: 8.904465, got: -21100.156250
+Error at: [2][14][1], expected: 6.334911, got: -21659.470703
+Error at: [2][15][1], expected: 15.179942, got: -21869.591797
+Error at: [2][15][2], expected: 2.995456, got: -21866.617188
+Error at: [2][16][2], expected: 1.379296, got: -22093.134766
+Error at: [2][17][2], expected: 1.250883, got: -22350.439453
+Error at: [2][18][2], expected: 11.967387, got: -22580.472656
+Error at: [2][19][2], expected: 14.491076, got: -22818.406250
+Error at: [2][20][2], expected: 4.995071, got: -23068.808594
+Error at: [2][21][1], expected: 7.170467, got: -23315.392578
+Error at: [2][22][1], expected: 12.949148, got: -23547.375000
+Error at: [2][23][1], expected: 10.489214, got: -23776.529297
+Error at: [3][13][1], expected: 16.550148, got: -29448.939453
+Error at: [3][17][2], expected: 12.493658, got: -30353.699219
+Error at: [3][18][2], expected: 13.864781, got: -30548.992188
+Error at: [3][19][2], expected: 4.943325, got: -30804.251953
+Error at: [3][24][1], expected: 27.812096, got: -32065.205078
+Error at: [3][25][1], expected: 24.207235, got: -32245.019531
+Error at: [4][0][1], expected: 24.849499, got: 32015.285156
+Error at: [4][1][1], expected: 0.641822, got: 31815.804688
+Error at: [4][9][1], expected: 50.018288, got: 29387.867188
+Error at: [4][13][1], expected: 9.765921, got: 27978.287109
+Error at: [4][16][2], expected: 6.602778, got: 27302.767578
+Error at: [4][17][2], expected: 8.291245, got: 27145.363281
+Error at: [4][24][1], expected: 8.729849, got: 25112.724609
+Error at: [4][25][1], expected: 11.027718, got: 24898.003906
+Error at: [4][26][1], expected: 7.803368, got: 24719.259766
+Error at: [5][0][1], expected: 25.723093, got: 23659.695312
+Error at: [5][1][1], expected: 1.586524, got: 23444.970703
+Error at: [5][9][1], expected: 18.328165, got: 21034.710938
+Error at: [5][13][2], expected: 3.842545, got: 19822.257812
+Error at: [5][14][2], expected: 9.424049, got: 19624.878906
+Error at: [5][15][2], expected: 3.967703, got: 19445.496094
+Error at: [5][16][1], expected: 15.235632, got: 19277.990234
+Error at: [5][20][1], expected: 7.417064, got: 18121.025391
+Error at: [5][26][1], expected: 14.390646, got: 16563.521484
+Error at: [5][27][1], expected: 1.623285, got: 16388.478516
+Error at: [6][2][1], expected: 4.569480, got: 15066.855469
+Error at: [6][3][1], expected: 26.766336, got: 14788.097656
+Error at: [6][8][1], expected: 6.405358, got: 13119.965820
+Error at: [6][8][2], expected: 3.391219, got: 13123.333008
+Error at: [6][9][2], expected: 3.930440, got: 12844.776367
+Error at: [6][10][2], expected: 3.893745, got: 12538.975586
+Error at: [6][11][2], expected: 12.154959, got: 12273.572266
+Error at: [6][12][2], expected: 3.440026, got: 11987.609375
+Error at: [6][17][1], expected: 24.723618, got: 10906.613281
+Error at: [6][21][1], expected: 3.252022, got: 9596.178711
+Error at: [6][22][1], expected: 6.170729, got: 9346.585938
+Error at: [6][26][1], expected: 12.942309, got: 8398.989258
+Error at: [6][27][1], expected: 21.324909, got: 8274.413086
+Error at: [7][2][1], expected: 14.176674, got: 6857.199219
+Error at: [7][3][1], expected: 38.352375, got: 6537.340820
+Error at: [7][4][1], expected: 7.174978, got: 6127.221680
+Error at: [7][7][2], expected: 14.403185, got: 5029.892578
+Error at: [7][8][2], expected: 20.447449, got: 4623.887695
+Error at: [7][9][1], expected: 12.157274, got: 4240.854004
+Error at: [7][9][2], expected: 13.780937, got: 4254.607422
+Error at: [7][10][1], expected: 5.051852, got: 3945.074219
+Error at: [7][10][2], expected: 18.591108, got: 3963.638184
+Error at: [7][11][1], expected: 10.490851, got: 3683.117676
+Error at: [7][11][2], expected: 11.182714, got: 3694.271973
+Error at: [7][17][1], expected: 13.328519, got: 2103.803955
+Error at: [7][22][1], expected: 5.366909, got: 489.398010
+Error at: [7][26][1], expected: 5.916481, got: -460.337616
+Error at: [7][27][1], expected: 36.239643, got: -580.451782
+Error at: [7][28][1], expected: 4.790538, got: -726.372986
+Error at: [8][2][1], expected: 17.175158, got: -1992.593384
+Error at: [8][3][1], expected: 11.753960, got: -2430.951172
+Error at: [8][5][1], expected: 3.508152, got: -3203.264160
+Error at: [8][6][2], expected: 12.089674, got: -3512.478027
+Error at: [8][7][2], expected: 36.551052, got: -3814.437500
+Error at: [8][8][2], expected: 15.062244, got: -4228.775391
+Error at: [8][9][1], expected: 14.444320, got: -4633.101074
+Error at: [8][10][1], expected: 18.444290, got: -4958.179199
+Error at: [8][11][1], expected: 1.751587, got: -5306.410645
+Error at: [8][15][1], expected: 5.554815, got: -6606.105957
+Error at: [8][16][1], expected: 2.705842, got: -6817.136230
+Error at: [8][22][1], expected: 4.954029, got: -8657.962891
+Error at: [8][27][1], expected: 20.449677, got: -9777.120117
+Error at: [8][28][1], expected: 35.693882, got: -9874.993164
+Error at: [9][5][1], expected: 4.449321, got: -12559.788086
+Error at: [9][6][1], expected: 26.775026, got: -12730.157227
+Error at: [9][6][2], expected: 12.228323, got: -12717.956055
+Error at: [9][7][2], expected: 13.727211, got: -12928.900391
+Error at: [9][16][1], expected: 9.240438, got: -16472.988281
+Error at: [9][18][2], expected: 2.240324, got: -16935.542969
+Error at: [9][19][1], expected: 11.108686, got: -17218.826172
+Error at: [9][20][1], expected: 5.317892, got: -17607.789062
+Error at: [9][28][1], expected: 23.947269, got: -19722.687500
+Error at: [9][29][1], expected: 28.946125, got: -19836.691406
+Error at: [10][6][1], expected: 70.335831, got: -22590.470703
+Error at: [10][7][1], expected: 4.951821, got: -22794.873047
+Error at: [10][13][1], expected: 8.643294, got: -25552.126953
+Error at: [10][16][1], expected: 3.925317, got: -26504.130859
+Error at: [10][18][2], expected: 10.912220, got: -26892.750000
+Error at: [10][19][1], expected: 13.839943, got: -27234.498047
+Error at: [10][29][1], expected: 30.981054, got: -30071.382812
+Error at: [11][2][1], expected: 17.782219, got: -31165.187500
+Error at: [11][6][1], expected: 6.305800, got: 32646.277344
+Error at: [11][7][1], expected: 18.171265, got: 32498.029297
+Error at: [11][7][2], expected: 11.069116, got: 32509.074219
+Error at: [11][18][1], expected: 25.130825, got: 28474.177734
+Error at: [11][18][2], expected: 2.173656, got: 28476.322266
+Error at: [11][29][1], expected: 1.607015, got: 25066.392578
+Error at: [12][2][1], expected: 23.487434, got: 23955.822266
+Error at: [12][7][1], expected: 21.128014, got: 22106.796875
+Error at: [12][7][2], expected: 15.565303, got: 22122.339844
+Error at: [12][11][1], expected: 29.883295, got: 20765.757812
+Error at: [12][15][1], expected: 5.398845, got: 19014.552734
+Error at: [12][18][1], expected: 3.564527, got: 18219.392578
+Error at: [13][1][1], expected: 3.572812, got: 13927.027344
+Error at: [13][4][1], expected: 2.542575, got: 12596.680664
+Error at: [13][7][1], expected: 1.473894, got: 11575.556641
+Error at: [13][7][2], expected: 9.825225, got: 11585.360352
+Error at: [13][11][1], expected: 59.513634, got: 10151.310547
+Error at: [13][12][1], expected: 11.902109, got: 9650.279297
+Error at: [13][18][1], expected: 2.836636, got: 7534.256836
+Error at: [14][4][1], expected: 9.853481, got: 1935.756958
+Error at: [14][7][1], expected: 10.237373, got: 932.210754
+Error at: [14][7][2], expected: 2.489928, got: 934.678162
+Error at: [14][18][1], expected: 8.639256, got: -2780.222656
+Error at: [15][4][1], expected: 12.902681, got: -8583.464844
+Error at: [15][7][1], expected: 27.048027, got: -9645.734375
+Error at: [15][8][1], expected: 3.731143, got: -9918.872070
+Error at: [15][9][1], expected: 44.383339, got: -10103.238281
+Error at: [15][10][1], expected: 29.294849, got: -10403.201172
+Error at: [15][17][1], expected: 13.677637, got: -13051.879883
+Error at: [15][18][1], expected: 64.620750, got: -13257.810547
+Error at: [15][29][1], expected: 4.825084, got: -16466.796875
+Error at: [16][4][1], expected: 12.940456, got: -18792.185547
+Error at: [16][8][1], expected: 40.606174, got: -20201.166016
+Error at: [16][9][1], expected: 60.484219, got: -20391.019531
+Error at: [16][14][1], expected: 2.241524, got: -22244.134766
+Error at: [16][15][1], expected: 1.664303, got: -22510.312500
+Error at: [16][17][1], expected: 17.379393, got: -23113.191406
+Error at: [16][18][1], expected: 21.033394, got: -23487.585938
+Error at: [16][20][1], expected: 5.164550, got: -24077.822266
+Error at: [16][28][1], expected: 6.000773, got: -26259.890625
+Error at: [17][5][1], expected: 19.680313, got: -29285.201172
+Error at: [17][9][1], expected: 31.715500, got: -30716.439453
+Error at: [17][15][1], expected: 28.822910, got: -32553.015625
+Error at: [17][16][1], expected: 0.508751, got: 32739.128906
+Error at: [17][19][1], expected: 34.343903, got: 31758.041016
+Error at: [17][19][2], expected: 4.058136, got: 31762.076172
+Error at: [17][20][1], expected: 60.279980, got: 31586.437500
+Error at: [17][27][1], expected: 3.636275, got: 29791.126953
+Error at: [17][28][1], expected: 1.350824, got: 29457.960938
+Error at: [18][15][1], expected: 2.022807, got: 22859.005859
+Error at: [18][16][1], expected: 43.733818, got: 22628.894531
+Error at: [18][17][1], expected: 5.588924, got: 22349.447266
+Error at: [18][23][2], expected: 3.637880, got: 21086.779297
+Error at: [18][26][1], expected: 9.131021, got: 20420.453125
+Error at: [18][27][1], expected: 6.040479, got: 20096.697266
+Error at: [19][8][1], expected: 40.000652, got: 15362.560547
+Error at: [19][11][2], expected: 3.128372, got: 14120.296875
+Error at: [19][12][2], expected: 10.304293, got: 13769.871094
+Error at: [19][13][1], expected: 25.113277, got: 13428.962891
+Error at: [19][13][2], expected: 1.722977, got: 13430.649414
+Error at: [19][16][1], expected: 27.528805, got: 12081.192383
+Error at: [19][17][1], expected: 48.392181, got: 11810.363281
+Error at: [19][18][1], expected: 26.233101, got: 11522.041016
+Error at: [19][22][2], expected: 9.274310, got: 10589.047852
+Error at: [19][23][1], expected: 22.603966, got: 10453.345703
+Error at: [19][23][2], expected: 13.450713, got: 10466.781250
+Error at: [19][24][1], expected: 6.549376, got: 10278.661133
+Error at: [19][25][1], expected: 11.712669, got: 10036.523438
+Error at: [19][26][1], expected: 10.434505, got: 9748.450195
+Error at: [19][27][2], expected: 0.721310, got: 9436.781250
+Error at: [19][28][2], expected: 11.150696, got: 9167.981445
+Error at: [19][29][2], expected: 16.617733, got: 8926.159180
+Error at: [20][9][1], expected: 16.150131, got: 4142.868164
+Error at: [20][10][1], expected: 31.316078, got: 3833.452148
+Error at: [20][10][2], expected: 8.016960, got: 3841.440918
+Error at: [20][11][1], expected: 4.778792, got: 3579.918457
+Error at: [20][11][2], expected: 6.742111, got: 3586.632080
+Error at: [20][12][1], expected: 27.003031, got: 3350.077637
+Error at: [20][13][1], expected: 6.417595, got: 3025.911377
+Error at: [20][18][2], expected: 0.223644, got: 1210.243408
+Error at: [20][19][2], expected: 13.040103, got: 1007.201843
+Error at: [20][20][2], expected: 12.970826, got: 842.690002
+Error at: [20][21][2], expected: 15.695916, got: 674.138733
+Error at: [20][22][1], expected: 0.066102, got: 514.861633
+Error at: [20][22][2], expected: 19.139969, got: 533.986267
+Error at: [20][23][1], expected: 11.608564, got: 368.610291
+Error at: [20][23][2], expected: 13.034964, got: 381.629272
+Error at: [20][24][1], expected: 11.368119, got: 190.104706
+Error at: [20][24][2], expected: 5.205257, got: 195.292435
+Error at: [20][25][1], expected: 12.671765, got: -28.703491
+Error at: [20][25][2], expected: 2.723803, got: -25.999115
+Error at: [20][26][2], expected: 4.112432, got: -311.688904
+Error at: [20][27][2], expected: 9.349944, got: -614.816772
+Error at: [20][28][2], expected: 18.232353, got: -881.977173
+Error at: [20][29][2], expected: 19.579185, got: -1131.209229
+Error at: [21][6][1], expected: 32.401077, got: -4286.682617
+Error at: [21][9][1], expected: 8.521241, got: -5965.569336
+Error at: [21][10][1], expected: 2.904181, got: -6302.286133
+Error at: [21][11][1], expected: 4.299359, got: -6592.099609
+Error at: [21][18][2], expected: 9.209338, got: -9032.108398
+Error at: [21][19][2], expected: 15.741894, got: -9191.436523
+Error at: [21][20][1], expected: 0.571768, got: -9356.842773
+Error at: [21][20][2], expected: 6.238249, got: -9350.620117
+Error at: [21][21][1], expected: 3.529229, got: -9533.061523
+Error at: [21][21][2], expected: 1.828552, got: -9531.250000
+Error at: [22][0][1], expected: 4.948137, got: -11753.121094
+Error at: [22][6][1], expected: 20.193848, got: -14584.702148
+Error at: [22][7][1], expected: 35.073154, got: -15149.411133
+Error at: [22][8][1], expected: 26.304523, got: -15752.607422
+Error at: [23][0][1], expected: 37.773975, got: -22296.937500
+Error at: [23][6][1], expected: 21.985054, got: -25056.316406
+Error at: [23][7][1], expected: 43.500866, got: -25628.560547
+Error at: [24][0][1], expected: 7.188181, got: -32237.996094
+Error at: [24][1][1], expected: 35.000751, got: -32469.250000
+Error at: [24][2][1], expected: 16.353930, got: -32746.062500
+Error at: [24][6][1], expected: 46.232788, got: 30898.673828
+Error at: [24][23][1], expected: 0.234433, got: 25880.843750
+Error at: [25][1][1], expected: 5.043955, got: 23483.306641
+Error at: [25][2][1], expected: 27.002930, got: 23238.351562
+Error at: [25][6][1], expected: 8.703484, got: 21524.394531
+Error at: [25][28][1], expected: 9.123201, got: 15209.413086
+Error at: [25][29][1], expected: 10.254171, got: 14916.822266
+Error at: [26][3][1], expected: 26.441296, got: 13784.455078
+Error at: [26][4][1], expected: 27.826033, got: 13579.309570
+Error at: [26][27][1], expected: 23.172424, got: 6668.166504
+Error at: [26][28][1], expected: 18.909851, got: 6390.091797
+Error at: [27][3][1], expected: 3.943484, got: 4882.651367
+Error at: [27][4][1], expected: 69.794136, got: 4716.737793
+Error at: [27][5][1], expected: 18.448154, got: 4434.324219
+Error at: [27][26][1], expected: 18.924976, got: -1716.319336
+Error at: [27][27][1], expected: 7.509876, got: -2041.177490
+Error at: [28][4][1], expected: 19.243095, got: -4121.317871
+Error at: [28][5][1], expected: 48.192989, got: -4354.125977
+Error at: [28][26][1], expected: 0.253946, got: -10357.947266
+Error at: [28][29][1], expected: 2.621156, got: -11284.914062
+Error at: [29][5][1], expected: 5.313491, got: -12940.694336
+241 pixels are too far from reference design.
+@E Simulation failed: Function 'main' returns nonzero value '1'.
+ERROR: [SIM 211-100] 'csim_design' failed: nonzero return value.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+ERROR: 4
+INFO: [HLS 200-112] Total CPU user time: 2 seconds. Total CPU system time: 2 seconds. Total elapsed time: 10.702 seconds; peak allocated memory: 135.441 MB.

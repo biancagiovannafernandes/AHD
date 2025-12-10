@@ -6,7 +6,7 @@
           <constraint constraint_type="pragma interface" mode="ap_memory" register_option="0"/>
         </hw>
       </arg>
-      <arg id="1" access_type="rw" src_name="result" src_type="ap_fixed&lt;32, 16, AP_TRN, AP_WRAP, 0&gt;*" src_isptr="1" src_bitwidth="32" src_size_or_depth="3600">
+      <arg id="1" access_type="w" src_name="result" src_type="ap_fixed&lt;32, 16, AP_TRN, AP_WRAP, 0&gt;*" src_isptr="1" src_bitwidth="32" src_size_or_depth="3600">
         <hw hw_usage="data" hw_interface="BRAM" hw_name="result" hw_bitwidth="32" hw_size_or_depth="3600" hw_kernel_support="false">
           <constraint constraint_type="pragma interface" mode="ap_memory" register_option="0"/>
         </hw>

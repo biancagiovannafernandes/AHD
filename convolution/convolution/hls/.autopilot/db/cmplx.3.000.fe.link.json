@@ -9,7 +9,7 @@
     "instructions": 2,
     "memory_accesses": 0,
     "name": "convolution2d",
-    "total_instructions": 478
+    "total_instructions": 574
   },
   "1": {
     "basicblocks": 37,
@@ -17,16 +17,16 @@
     "control_depth": 1,
     "def_use_depth": 2,
     "file": "convolution.hpp",
-    "fileloc": 47,
-    "instructions": 102,
+    "fileloc": 48,
+    "instructions": 117,
     "loads": {
-      "L": 2
+      "L": 3
     },
-    "memory_accesses": 6,
+    "memory_accesses": 7,
     "name": "convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0>, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0> >",
     "stores": {
-      "L": 2
+      "L": 3
     },
-    "total_instructions": 476
+    "total_instructions": 572
   }
 }

@@ -22,75 +22,41 @@
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>67530</Best-caseLatency>
-<Average-caseLatency>67530</Average-caseLatency>
-<Worst-caseLatency>67530</Worst-caseLatency>
-<Best-caseRealTimeLatency>0.675 ms</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>0.675 ms</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>0.675 ms</Worst-caseRealTimeLatency>
-<Interval-min>67531</Interval-min>
-<Interval-max>67531</Interval-max>
+<Best-caseLatency>64806</Best-caseLatency>
+<Average-caseLatency>64806</Average-caseLatency>
+<Worst-caseLatency>64806</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.648 ms</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.648 ms</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.648 ms</Worst-caseRealTimeLatency>
+<Interval-min>64807</Interval-min>
+<Interval-max>64807</Interval-max>
 <PerformancePragma>-</PerformancePragma>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<loop_output_line>
+<loop_output_line_loop_output_column_loop_output_depth_loop_kernel_line_loop_kernel_column>
 <Slack>8.70</Slack>
-<TripCount>30</TripCount>
+<TripCount>32400</TripCount>
 <isPerfectNested>0</isPerfectNested>
-<Latency>67529</Latency>
-<AbsoluteTimeLatency>675290</AbsoluteTimeLatency>
-<IterationLatency>2251</IterationLatency>
+<Latency>64804</Latency>
+<AbsoluteTimeLatency>648040</AbsoluteTimeLatency>
+<PipelineII>2</PipelineII>
+<PipelineDepth>7</PipelineDepth>
 <PerformancePragma>-</PerformancePragma>
 <InstanceList>
 </InstanceList>
-<loop_output_column>
-<Slack>8.70</Slack>
-<TripCount>30</TripCount>
-<isPerfectNested>1</isPerfectNested>
-<Latency>2249</Latency>
-<AbsoluteTimeLatency>22490</AbsoluteTimeLatency>
-<IterationLatency>75</IterationLatency>
-<PerformancePragma>-</PerformancePragma>
-<InstanceList>
-</InstanceList>
-<loop_output_depth>
-<Slack>8.70</Slack>
-<TripCount>4</TripCount>
-<isPerfectNested>1</isPerfectNested>
-<Latency>58</Latency>
-<AbsoluteTimeLatency>580</AbsoluteTimeLatency>
-<PipelineII>14</PipelineII>
-<PipelineDepth>17</PipelineDepth>
-<PerformancePragma>-</PerformancePragma>
-<InstanceList>
-</InstanceList>
-</loop_output_depth>
-</loop_output_column>
-</loop_output_line>
+</loop_output_line_loop_output_column_loop_output_depth_loop_kernel_line_loop_kernel_column>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>src/convolution.hpp:52~src/convolution.cpp:5</SourceLocation>
+<SourceLocation>src/convolution.hpp:61~src/convolution.cpp:5</SourceLocation>
 <SummaryOfLoopViolations>
-<loop_output_line>
-<Name>loop_output_line</Name>
-<IssueType>-</IssueType>
-<ViolationType>-</ViolationType>
-<SourceLocation>src/convolution.hpp:72~src/convolution.cpp:5</SourceLocation>
-<loop_output_column>
-<Name>loop_output_column</Name>
-<IssueType>-</IssueType>
-<ViolationType>-</ViolationType>
-<SourceLocation>src/convolution.hpp:72~src/convolution.cpp:5</SourceLocation>
-<loop_output_depth>
-<Name>loop_output_depth</Name>
+<loop_output_line_loop_output_column_loop_output_depth_loop_kernel_line_loop_kernel_column>
+<Name>loop_output_line_loop_output_column_loop_output_depth_loop_kernel_line_loop_kernel_column</Name>
 <IssueType>II Violation</IssueType>
 <ViolationType>Resource Limitation</ViolationType>
-<SourceLocation>src/convolution.hpp:58~src/convolution.cpp:5</SourceLocation>
-</loop_output_depth>
-</loop_output_column>
-</loop_output_line>
+<SourceLocation>src/convolution.hpp:64~src/convolution.cpp:5</SourceLocation>
+</loop_output_line_loop_output_column_loop_output_depth_loop_kernel_line_loop_kernel_column>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -98,8 +64,8 @@
 <AreaEstimates>
 <Resources>
 <DSP>8</DSP>
-<FF>2949</FF>
-<LUT>3122</LUT>
+<FF>673</FF>
+<LUT>957</LUT>
 <BRAM_18K>0</BRAM_18K>
 <URAM>0</URAM>
 </Resources>
@@ -295,18 +261,6 @@
 <IOProtocol>ap_memory</IOProtocol>
 <IOConfig></IOConfig>
 <Dir>out</Dir>
-<Bits>32</Bits>
-<Attribute>data</Attribute>
-<CType>int</CType>
-</RtlPorts>
-<RtlPorts>
-<name>result_q0</name>
-<Object>result</Object>
-<Type>array</Type>
-<Scope></Scope>
-<IOProtocol>ap_memory</IOProtocol>
-<IOConfig></IOConfig>
-<Dir>in</Dir>
 <Bits>32</Bits>
 <Attribute>data</Attribute>
 <CType>int</CType>

@@ -41,10 +41,10 @@ eval "::AESL_LIB_XILADAPTER::xil_bram_gen { \
     name result \
     reset_level 1 \
     sync_rst true \
-    dir IO \
+    dir O \
     corename result \
     op interface \
-    ports { result_address0 { O 12 vector } result_ce0 { O 1 bit } result_we0 { O 1 bit } result_d0 { O 32 vector } result_q0 { I 32 vector } } \
+    ports { result_address0 { O 12 vector } result_ce0 { O 1 bit } result_we0 { O 1 bit } result_d0 { O 32 vector } } \
 } "
 } else {
 puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'result'"

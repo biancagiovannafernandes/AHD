@@ -19,11 +19,11 @@ set C_modelName {convolution2d}
 set C_modelType { void 0 }
 set ap_memory_interface_dict [dict create]
 dict set ap_memory_interface_dict image_r { MEM_WIDTH 32 MEM_SIZE 12288 MASTER_TYPE BRAM_CTRL MEM_ADDRESS_MODE WORD_ADDRESS PACKAGE_IO port READ_LATENCY 1 }
-dict set ap_memory_interface_dict result { MEM_WIDTH 32 MEM_SIZE 14400 MASTER_TYPE BRAM_CTRL MEM_ADDRESS_MODE WORD_ADDRESS PACKAGE_IO port READ_LATENCY 0 }
+dict set ap_memory_interface_dict result { MEM_WIDTH 32 MEM_SIZE 14400 MASTER_TYPE BRAM_CTRL MEM_ADDRESS_MODE WORD_ADDRESS PACKAGE_IO port READ_LATENCY 1 }
 dict set ap_memory_interface_dict weights { MEM_WIDTH 32 MEM_SIZE 432 MASTER_TYPE BRAM_CTRL MEM_ADDRESS_MODE WORD_ADDRESS PACKAGE_IO port READ_LATENCY 1 }
 set C_modelArgList {
 	{ image_r int 32 regular {array 3072 { 1 1 } 1 1 }  }
-	{ result int 32 regular {array 3600 { 2 3 } 1 1 }  }
+	{ result int 32 regular {array 3600 { 0 3 } 0 1 }  }
 	{ weights int 32 regular {array 108 { 1 1 } 1 1 }  }
 }
 set hasAXIMCache 0
@@ -31,10 +31,10 @@ set l_AXIML2Cache [list]
 set AXIMCacheInstDict [dict create]
 set C_modelArgMapList {[ 
 	{ "Name" : "image_r", "interface" : "memory", "bitwidth" : 32, "direction" : "READONLY"} , 
- 	{ "Name" : "result", "interface" : "memory", "bitwidth" : 32, "direction" : "READWRITE"} , 
+ 	{ "Name" : "result", "interface" : "memory", "bitwidth" : 32, "direction" : "WRITEONLY"} , 
  	{ "Name" : "weights", "interface" : "memory", "bitwidth" : 32, "direction" : "READONLY"} ]}
 # RTL Port declarations: 
-set portNum 23
+set portNum 22
 set portList { 
 	{ ap_clk sc_in sc_logic 1 clock -1 } 
 	{ ap_rst sc_in sc_logic 1 reset -1 active_high_sync } 
@@ -52,7 +52,6 @@ set portList {
 	{ result_ce0 sc_out sc_logic 1 signal 1 } 
 	{ result_we0 sc_out sc_logic 1 signal 1 } 
 	{ result_d0 sc_out sc_lv 32 signal 1 } 
-	{ result_q0 sc_in sc_lv 32 signal 1 } 
 	{ weights_address0 sc_out sc_lv 7 signal 2 } 
 	{ weights_ce0 sc_out sc_logic 1 signal 2 } 
 	{ weights_q0 sc_in sc_lv 32 signal 2 } 
@@ -77,7 +76,6 @@ set NewPortList {[
  	{ "name": "result_ce0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "result", "role": "ce0" }} , 
  	{ "name": "result_we0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "result", "role": "we0" }} , 
  	{ "name": "result_d0", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "result", "role": "d0" }} , 
- 	{ "name": "result_q0", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "result", "role": "q0" }} , 
  	{ "name": "weights_address0", "direction": "out", "datatype": "sc_lv", "bitwidth":7, "type": "signal", "bundle":{"name": "weights", "role": "address0" }} , 
  	{ "name": "weights_ce0", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "weights", "role": "ce0" }} , 
  	{ "name": "weights_q0", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "weights", "role": "q0" }} , 
@@ -87,15 +85,15 @@ set NewPortList {[
 
 set ArgLastReadFirstWriteLatency {
 	convolution2d {
-		image_r {Type I LastRead 16 FirstWrite -1}
-		result {Type IO LastRead 17 FirstWrite 33}
-		weights {Type I LastRead 31 FirstWrite -1}}}
+		image_r {Type I LastRead 3 FirstWrite -1}
+		result {Type O LastRead -1 FirstWrite 7}
+		weights {Type I LastRead 4 FirstWrite -1}}}
 
 set hasDtUnsupportedChannel 0
 
 set PerformanceInfo {[
-	{"Name" : "Latency", "Min" : "67530", "Max" : "67530"}
-	, {"Name" : "Interval", "Min" : "67531", "Max" : "67531"}
+	{"Name" : "Latency", "Min" : "64806", "Max" : "64806"}
+	, {"Name" : "Interval", "Min" : "64807", "Max" : "64807"}
 ]}
 
 set PipelineEnableSignalInfo {[
@@ -104,7 +102,7 @@ set PipelineEnableSignalInfo {[
 
 set Spec2ImplPortList { 
 	image_r { ap_memory {  { image_r_address0 mem_address 1 12 }  { image_r_ce0 mem_ce 1 1 }  { image_r_q0 mem_dout 0 32 }  { image_r_address1 MemPortADDR2 1 12 }  { image_r_ce1 MemPortCE2 1 1 }  { image_r_q1 MemPortDOUT2 0 32 } } }
-	result { ap_memory {  { result_address0 mem_address 1 12 }  { result_ce0 mem_ce 1 1 }  { result_we0 mem_we 1 1 }  { result_d0 mem_din 1 32 }  { result_q0 mem_dout 0 32 } } }
+	result { ap_memory {  { result_address0 mem_address 1 12 }  { result_ce0 mem_ce 1 1 }  { result_we0 mem_we 1 1 }  { result_d0 mem_din 1 32 } } }
 	weights { ap_memory {  { weights_address0 mem_address 1 7 }  { weights_ce0 mem_ce 1 1 }  { weights_q0 mem_dout 0 32 }  { weights_address1 MemPortADDR2 1 7 }  { weights_ce1 MemPortCE2 1 1 }  { weights_q1 MemPortDOUT2 0 32 } } }
 }
 

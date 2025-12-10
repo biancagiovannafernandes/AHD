@@ -46,7 +46,7 @@ set TargetInfo xa7z020:-clg484:-1I
 set SourceFiles {sc {} c ../../src/convolution.cpp}
 set SourceFlags {sc {} c {{}}}
 set DirectiveFile {}
-set TBFiles {verilog H:/AHD_convolution/convolution/src/testbench.cpp bc H:/AHD_convolution/convolution/src/testbench.cpp vhdl H:/AHD_convolution/convolution/src/testbench.cpp sc H:/AHD_convolution/convolution/src/testbench.cpp cas H:/AHD_convolution/convolution/src/testbench.cpp c {}}
+set TBFiles {verilog C:/Users/bdecastr/AHD/convolution/src/testbench.cpp bc C:/Users/bdecastr/AHD/convolution/src/testbench.cpp vhdl C:/Users/bdecastr/AHD/convolution/src/testbench.cpp sc C:/Users/bdecastr/AHD/convolution/src/testbench.cpp cas C:/Users/bdecastr/AHD/convolution/src/testbench.cpp c {}}
 set SpecLanguage C
 set TVInFiles {bc {} c {} sc {} cas {} vhdl {} verilog {}}
 set TVOutFiles {bc {} c {} sc {} cas {} vhdl {} verilog {}}

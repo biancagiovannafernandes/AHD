@@ -1,6 +1,6 @@
 <ENTRY>
 {
- "thisFile": "H:/AHD_convolution\\convolution\\convolution\\convolution.hlsrun_csim_summary",
+ "thisFile": "C:/Users\\bdecastr\\AHD\\convolution\\convolution\\convolution.hlsrun_csim_summary",
  "connectId": "",
  "serverToken": "",
  "timestamp": "0"
@@ -9,34 +9,34 @@
 <ENTRY>
 {
  "type": "ET_CmdStep",
- "dateTimestamp": "12/10/25 10:19:14",
- "timestampMillis": "1765358354744",
+ "dateTimestamp": "12/10/25 17:46:11",
+ "timestampMillis": "1765385171476",
  "buildStep": {
-  "cmdId": "ba29ecf1-97ce-41b6-9741-445d08d59fb4",
+  "cmdId": "1b9469d7-756e-4448-aa5c-9d8a9112f0f2",
   "name": "vitis-run",
-  "logFile": "H:/AHD_convolution\\convolution\\convolution\\logs\\convolution.steps.log",
-  "commandLine": "C:/Xilinx/2025.1/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config H:\\AHD_convolution\\convolution\\hls_config.cfg --work_dir convolution ",
+  "logFile": "C:/Users\\bdecastr\\AHD\\convolution\\convolution\\logs\\convolution.steps.log",
+  "commandLine": "C:/Xilinx/2025.1/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config C:\\Users\\bdecastr\\AHD\\convolution\\hls_config.cfg --work_dir convolution ",
   "args": [
    "--mode",
    "hls",
    "--csim",
    "--config",
-   "H:\\AHD_convolution\\convolution\\hls_config.cfg",
+   "C:\\Users\\bdecastr\\AHD\\convolution\\hls_config.cfg",
    "--work_dir",
    "convolution"
   ],
   "iniFiles": [],
-  "cwd": "H:\\AHD_convolution\\convolution"
+  "cwd": "C:\\Users\\bdecastr\\AHD\\convolution"
  }
 }
 </ENTRY>
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "12/10/25 10:19:14",
- "timestampMillis": "1765358354748",
+ "dateTimestamp": "12/10/25 17:46:11",
+ "timestampMillis": "1765385171477",
  "status": {
-  "cmdId": "ba29ecf1-97ce-41b6-9741-445d08d59fb4",
+  "cmdId": "1b9469d7-756e-4448-aa5c-9d8a9112f0f2",
   "state": "CS_RUNNING"
  }
 }
@@ -44,8 +44,8 @@
 <ENTRY>
 {
  "type": "ET_FlowMetaData",
- "dateTimestamp": "12/10/25 10:19:22",
- "timestampMillis": "1765358362394",
+ "dateTimestamp": "12/10/25 17:46:17",
+ "timestampMillis": "1765385177015",
  "buildSummary": {
   "hardwarePlatform": "",
   "hardwareDsa": "",
@@ -64,8 +64,8 @@
      "uuid": ""
     },
     "sources": [
-     "H:/AHD_convolution\\convolution\\src\\convolution.cpp",
-     "H:/AHD_convolution\\convolution\\src\\convolution.hpp"
+     "C:/Users\\bdecastr\\AHD\\convolution\\src\\convolution.cpp",
+     "C:/Users\\bdecastr\\AHD\\convolution\\src\\convolution.hpp"
     ],
     "psSources": [],
     "cuNames": [],
@@ -81,26 +81,26 @@
 <ENTRY>
 {
  "type": "ET_SubCmdStep",
- "dateTimestamp": "12/10/25 10:19:22",
- "timestampMillis": "1765358362398",
+ "dateTimestamp": "12/10/25 17:46:17",
+ "timestampMillis": "1765385177017",
  "buildStep": {
-  "cmdId": "a8a5822b-de96-4860-8f82-1db0dfa4a211",
+  "cmdId": "c15a5cd6-8c2f-4b4b-bab5-d7e0966bde74",
   "name": "",
-  "logFile": "H:/AHD_convolution\\convolution\\convolution\\hls\\hls.log",
+  "logFile": "C:/Users\\bdecastr\\AHD\\convolution\\convolution\\hls\\hls.log",
   "commandLine": "",
   "args": [],
   "iniFiles": [],
-  "cwd": "H:\\AHD_convolution\\convolution"
+  "cwd": "C:\\Users\\bdecastr\\AHD\\convolution"
  }
 }
 </ENTRY>
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "12/10/25 10:19:22",
- "timestampMillis": "1765358362401",
+ "dateTimestamp": "12/10/25 17:46:17",
+ "timestampMillis": "1765385177018",
  "status": {
-  "cmdId": "a8a5822b-de96-4860-8f82-1db0dfa4a211",
+  "cmdId": "c15a5cd6-8c2f-4b4b-bab5-d7e0966bde74",
   "state": "CS_RUNNING"
  }
 }
@@ -108,10 +108,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "12/10/25 10:19:29",
- "timestampMillis": "1765358369744",
+ "dateTimestamp": "12/10/25 17:46:23",
+ "timestampMillis": "1765385183107",
  "status": {
-  "cmdId": "a8a5822b-de96-4860-8f82-1db0dfa4a211",
+  "cmdId": "c15a5cd6-8c2f-4b4b-bab5-d7e0966bde74",
   "state": "CS_PASSED"
  }
 }
@@ -119,10 +119,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "12/10/25 10:19:29",
- "timestampMillis": "1765358369897",
+ "dateTimestamp": "12/10/25 17:46:23",
+ "timestampMillis": "1765385183193",
  "status": {
-  "cmdId": "ba29ecf1-97ce-41b6-9741-445d08d59fb4",
+  "cmdId": "1b9469d7-756e-4448-aa5c-9d8a9112f0f2",
   "state": "CS_PASSED"
  }
 }
@@ -130,8 +130,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "12/10/25 10:19:29",
- "timestampMillis": "1765358369901",
+ "dateTimestamp": "12/10/25 17:46:23",
+ "timestampMillis": "1765385183193",
  "report": {
   "path": "",
   "name": "",
@@ -144,8 +144,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "12/10/25 10:19:29",
- "timestampMillis": "1765358369902",
+ "dateTimestamp": "12/10/25 17:46:23",
+ "timestampMillis": "1765385183194",
  "report": {
   "path": "",
   "name": "",

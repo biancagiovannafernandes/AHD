@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'convolution2d'" level="0">
-<item name = "Date">Wed Dec 10 10:20:28 2025
+<item name = "Date">Wed Dec 10 17:47:04 2025
 </item>
 <item name = "Version">2025.1 (Build 6135595 on May 21 2025)</item>
 <item name = "Project">convolution</item>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">67530, 67530, 0.675 ms, 0.675 ms, 67531, 67531, no</column>
+<column name="">64806, 64806, 0.648 ms, 0.648 ms, 64807, 64807, no</column>
 </table>
 </item>
 <item name = "Detail">
@@ -35,9 +35,7 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- loop_output_line">67529, 67529, 2251, -, -, 30, no</column>
-<column name=" + loop_output_column">2249, 2249, 75, -, -, 30, no</column>
-<column name="  ++ loop_output_depth">58, 58, 17, 14, 1, 4, yes</column>
+<column name="- loop_output_line_loop_output_column_loop_output_depth_loop_kernel_line_loop_kernel_column">64804, 64804, 7, 2, 1, 32400, yes</column>
 </table>
 </item>
 </section>
